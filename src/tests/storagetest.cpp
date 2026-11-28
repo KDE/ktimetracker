@@ -4,6 +4,7 @@
     SPDX-License-Identifier: GPL-2.0-only OR GPL-3.0-only OR LicenseRef-KDE-Accepted-GPL
 */
 
+#include <QFileInfo>
 #include <QTest>
 
 #include <KCalendarCore/FileStorage>
@@ -85,10 +86,11 @@ void StorageTest::testLockPath()
 #endif
     QVERIFY(TimeTrackerStorage::createLockFileName(QUrl::fromLocalFile(QStringLiteral("/tmp/../var/hello.ics"))).endsWith(expectedSuffix1));
 
-    // SHA-1 of "https://abc/1/привет world"
-    QVERIFY(TimeTrackerStorage::createLockFileName(QUrl(QStringLiteral("https://abc/1/привет%20world")))
-                .endsWith(QDir().absoluteFilePath(QStringLiteral("/ktimetracker_7048956ad41735da76ae0da13d116b500753ba9e_"
-                                                                 "привет world.lock"))));
+    // SHA-1 of "https://abc/1/привет world". Only compare the file
+    // name: the lock file lives in the platform-specific temporary
+    // directory, which is not at the filesystem root on Windows.
+    QCOMPARE(QFileInfo(TimeTrackerStorage::createLockFileName(QUrl(QStringLiteral("https://abc/1/привет%20world")))).fileName(),
+             QStringLiteral("ktimetracker_7048956ad41735da76ae0da13d116b500753ba9e_привет world.lock"));
 }
 
 QTEST_MAIN(StorageTest)
