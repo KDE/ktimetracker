@@ -2,30 +2,31 @@
 # Abdurahmonov Nurali <mavnur@gmail.com>, 2006.
 # Mashrab Kuvatov <kmashrab@uni-bremen.de>, 2006.
 #
+# SPDX-FileCopyrightText: 2026 Mirzobek Idiyev <idiyevmh@gmail.com>
 msgid ""
 msgstr ""
-"Project-Id-Version: karm\n"
+"Project-Id-Version: ktimetracker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-22 01:06+0000\n"
-"PO-Revision-Date: 2006-02-12 19:43+0100\n"
-"Last-Translator: Mashrab Kuvatov <kmashrab@uni-bremen.de>\n"
-"Language-Team: Uzbek <floss-uz-l10n@googlegroups.com>\n"
+"PO-Revision-Date: 2026-11-21 20:08+0500\n"
+"Last-Translator: Mirzobek Idiyev <idiyevmh@gmail.com>\n"
+"Language-Team: Uzbek <kde-i18n-doc@kde.org>\n"
 "Language: uz\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"X-Generator: KBabel 1.10.2\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Lokalize 26.08.3\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
 msgid "Your names"
-msgstr "Nurali Abdurahmonov"
+msgstr "Nurali Abdurahmonov, Mirzobek Idiyev"
 
 #, kde-format
 msgctxt "EMAIL OF TRANSLATORS"
 msgid "Your emails"
-msgstr "mavnur@gmail.com"
+msgstr "mavnur@gmail.com, idiyevmh@gmail.com"
 
 #: base/idletimedetector.cpp:58
 #, kde-format
@@ -34,46 +35,45 @@ msgid ""
 "Apply the idle time since %1 to all active\n"
 "timers and keep them running."
 msgstr ""
+"%1 dan buyon harakatsizlik vaqtini barça faol\n"
+"taymerlarga qöllaş va ularni işlaşda davom ettiriş."
 
 #: base/idletimedetector.cpp:61
 #, kde-format
 msgctxt "@action:button"
 msgid "Continue Timing"
-msgstr ""
+msgstr "Vaqtni hisoblaşni davom ettiriş"
 
 #: base/idletimedetector.cpp:63
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Stop timing and revert back to the time at %1"
-msgstr ""
+msgstr "Vaqtni hisoblaşni töxtatiş va %1 dagi vaqtga qaytiş"
 
 #: base/idletimedetector.cpp:64
 #, kde-format
 msgctxt "@action:button"
 msgid "Revert Timing"
-msgstr ""
+msgstr "Vaqtni qaytariş"
 
 #: base/idletimedetector.cpp:67
-#, fuzzy, kde-format
-#| msgid "Desktop has been idle since %1. What should we do?"
+#, kde-format
 msgid "Desktop has been idle since %1. What do you want to do?"
-msgstr "Ish stoli %1 dan buyon ishsiz turibdi. Nima qilishni istaysiz?"
+msgstr "Iş stoli %1 dan beri harakatsiz. Nima qilişni istaysiz?"
 
 #: base/mainwindow.cpp:37
-#, fuzzy, kde-format
-#| msgid "Configure KArm..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Configure KTimeTracker..."
-msgstr "KArm moslamasi..."
+msgstr "KTimeTracker ni sozlaş..."
 
 #: base/mainwindow.cpp:176 base/tray.cpp:79
 #, kde-format
 msgid "No active tasks"
-msgstr "Aktiv vazifalar yoʻq"
+msgstr "Faol vazifalar yöq"
 
 #: base/mainwindow.cpp:186 base/tray.cpp:99
-#, fuzzy, kde-format
-#| msgid ", "
+#, kde-format
 msgctxt "separator between task names"
 msgid ", "
 msgstr ", "
@@ -85,23 +85,27 @@ msgid ""
 "your iCalendar file. Also quit all applications using this file and remove "
 "any lock file related to its name from ~/.kde/share/apps/kabc/lock/ "
 msgstr ""
+"Yangi vazifani saqlaşda xatolik. Özgartirişlaringiz saqlanmadi. iCalendar "
+"faylini tahrirlaş mumkinligiga işonç hosil qiling. Şuningdek, uşbu fayldan "
+"foydalanayotgan barça ilovalardan çiqing va ~/.kde/share/apps/kabc/lock/ "
+"jildidan uning nomi bilan boğliq har qanday qulf faylini olib taşlang "
 
 #: base/taskview.cpp:197
 #, kde-format
 msgid ""
 "Your virtual desktop number is too high, desktop tracking will not work."
-msgstr ""
+msgstr "Virtual iş stoli raqamingiz juda katta, iş stolini kuzatiş işlamaydi."
 
 #: base/taskview.cpp:273
 #, kde-format
 msgctxt "@info:progress"
 msgid "Stopping timers..."
-msgstr ""
+msgstr "Taymerlar töxtatilmoqda..."
 
 #: base/taskview.cpp:273
 #, kde-format
 msgid "Cancel"
-msgstr ""
+msgstr "Bekor qiliş"
 
 #: base/taskview.cpp:339 base/taskview.cpp:415
 #, kde-format
@@ -115,76 +119,71 @@ msgid ""
 "your iCalendar file. Also quit all applications using this file and remove "
 "any lock file related to its name from ~/.kde/share/apps/kabc/lock/"
 msgstr ""
+"Yangi vazifani saqlaşda xatolik. Özgartirişlaringiz saqlanmadi. iCalendar "
+"faylini tahrirlaş mumkinligiga işonç hosil qiling. Şuningdek, uşbu fayldan "
+"foydalanayotgan barça ilovalardan çiqing va ~/.kde/share/apps/kabc/lock/ "
+"jildidan uning nomi bilan boğliq har qanday qulf faylini olib taşlang"
 
 #: base/taskview.cpp:395
-#, fuzzy, kde-format
-#| msgid "New Sub Task"
+#, kde-format
 msgctxt "@title:window"
 msgid "New Sub Task"
-msgstr "Yangi tub vazifa"
+msgstr "Yangi quyi vazifa"
 
 #: base/taskview.cpp:413
-#, fuzzy, kde-format
-#| msgid "Edit Task"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit Task"
-msgstr "Vazifani tahrirlash"
+msgstr "Vazifani tahrirlaş"
 
 #: base/taskview.cpp:444 base/taskview.cpp:485 base/taskview.cpp:507
 #, kde-format
 msgid "No task selected."
-msgstr "Vazifa tanlanmagan."
+msgstr "Heç qanday vazifa tanlanmagan."
 
 #: base/taskview.cpp:490
-#, fuzzy, kde-format
-#| msgid ""
-#| "Are you sure you want to delete the task named\n"
-#| "\"%1\" and its entire history?"
+#, kde-format
 msgid ""
 "Are you sure you want to delete the selected task and its entire history?\n"
 "Note: All subtasks and their history will also be deleted."
 msgstr ""
-"Rostdan \"%1\" nomli vazifani va uning butun\n"
-"tarixni oʻchirishni istaysizmi?"
+"Tanlangan vazifani va uning butun tarixini öçirişni istaysizmi?\n"
+"Eslatma: Barça quyi vazifalar va ularning tarixi ham öçiriladi."
 
 #: base/taskview.cpp:494
-#, fuzzy, kde-format
-#| msgid "Deleting Task"
+#, kde-format
 msgctxt "@title:window"
 msgid "Deleting Task"
-msgstr "Vazifa oʻchirilmoqda"
+msgstr "Vazifani öçiriş"
 
 #: base/timetrackerstorage.cpp:126
 #, kde-format
 msgid "Error loading \"%1\": could not find parent (uid=%2)"
-msgstr ""
+msgstr "\"%1\" ni yuklaşda xatolik: asosiy vazifa topilmadi (uid=%2)"
 
 #: base/timetrackerstorage.cpp:229
-#, fuzzy, kde-format
-#| msgid "Could not open \"%1\"."
+#, kde-format
 msgctxt "%1=lock file path"
 msgid "Could not write lock file \"%1\". Disk full?"
-msgstr "'%1' faylini ochib boʻlmadi."
+msgstr "\"%1\" qulf fayliga yozib bölmadi. Disk tölami?"
 
 #: base/timetrackerstorage.cpp:236
 #, kde-format
 msgctxt "%1=destination file path/URL"
 msgid "Failed to save iCalendar file as \"%1\"."
-msgstr ""
+msgstr "iCalendar faylini \"%1\" sifatida saqlab bölmadi."
 
 #: base/timetrackerwidget.cpp:138
-#, fuzzy, kde-format
-#| msgid "Start &New Session"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Start &New Session"
-msgstr "Yangi seansni &boshlash"
+msgstr "&Yangi seansni boşlaş"
 
 #: base/timetrackerwidget.cpp:139
-#, fuzzy, kde-format
-#| msgid "Start a new session"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Starts a new session"
-msgstr "Yangi seansni boshlash"
+msgstr "Yangi seansni boşlaydi"
 
 #: base/timetrackerwidget.cpp:141
 #, kde-format
@@ -193,19 +192,20 @@ msgid ""
 "This will reset the session time to 0 for all tasks, to start a new session, "
 "without affecting the totals."
 msgstr ""
+"Bu umumiy vaqtga taʼsir qilmasdan yangi seansni boşlaş uçun barça vazifalar "
+"uçun seans vaqtini 0 ga qaytaradi."
 
 #: base/timetrackerwidget.cpp:149
-#, fuzzy, kde-format
-#| msgid "Log history"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit History..."
-msgstr "Log tarixi"
+msgstr "Tarixni tahrirlaş..."
 
 #: base/timetrackerwidget.cpp:150
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Edits history of all tasks of the current document"
-msgstr ""
+msgstr "Joriy hujjatdagi barça vazifalar tarixini tahrirlaydi"
 
 #: base/timetrackerwidget.cpp:152
 #, kde-format
@@ -214,18 +214,20 @@ msgid ""
 "A window will be opened where you can change start and stop times of tasks "
 "or add a comment to them."
 msgstr ""
+"Vazifalarning boşlaniş va tugaş vaqtlarini özgartiriş yoki ularga izoh qöşiş "
+"mumkin bölgan oyna oçiladi."
 
 #: base/timetrackerwidget.cpp:162
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Reset All Times"
-msgstr "Hamma taymerlarni &toʻxtatish"
+msgstr "Barça vaqtlarni &tiklaş"
 
 #: base/timetrackerwidget.cpp:163
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Resets all times"
-msgstr "Hamma taymerlarni &toʻxtatish"
+msgstr "Barça vaqtlarni tiklaydi"
 
 #: base/timetrackerwidget.cpp:165
 #, kde-format
@@ -234,20 +236,20 @@ msgid ""
 "This will reset the session and total time to 0 for all tasks, to restart "
 "from scratch."
 msgstr ""
+"Bu noldan qayta boşlaş uçun barça vazifalar uçun seans va umumiy vaqtni 0 ga "
+"tiklaydi."
 
 #: base/timetrackerwidget.cpp:172
-#, fuzzy, kde-format
-#| msgid "Total Time"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Start"
-msgstr "Umumiy vaqt"
+msgstr "&Boşlaş"
 
 #: base/timetrackerwidget.cpp:173
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Starts timing for selected task"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Tanlangan vazifa uçun vaqt hisobini boşlaydi"
 
 #: base/timetrackerwidget.cpp:175
 #, kde-format
@@ -259,72 +261,72 @@ msgid ""
 "You may also start timing of tasks by double clicking the left mouse button "
 "on a given task. This will, however, stop timing of other tasks."
 msgstr ""
+"Bu tanlangan vazifa uçun vaqt hisobini boşlaydi.\n"
+"Hatto bir vaqtning özida bir neçta vazifa vaqtini hisoblaş mumkin.\n"
+"\n"
+"Şuningdek, berilgan vazifa ustida siçqonçaning çap tugmasini ikki marta "
+"bosiş orqali ham vaqt hisobini boşlaşingiz mumkin. Biroq bu boşqa vazifalar "
+"vaqtini hisoblaşni töxtatadi."
 
 #: base/timetrackerwidget.cpp:189
-#, fuzzy, kde-format
-#| msgid "S&top"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "S&top"
-msgstr "&Toʻxtatish"
+msgstr "&Töxtatiş"
 
 #: base/timetrackerwidget.cpp:190
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Stops timing of the selected task"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Tanlangan vazifa vaqtini hisoblaşni töxtatadi"
 
 #: base/timetrackerwidget.cpp:191
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Stops timing of the selected task"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Tanlangan vazifa vaqtini hisoblaşni töxtatadi"
 
 #: base/timetrackerwidget.cpp:198
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Focus on Searchbar"
-msgstr ""
+msgstr "Qidiruv satriga fokus"
 
 #: base/timetrackerwidget.cpp:199
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Sets the focus on the searchbar"
-msgstr ""
+msgstr "Fokusni qidiruv satriga örnatadi"
 
 #: base/timetrackerwidget.cpp:200
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "Sets the focus on the searchbar"
-msgstr ""
+msgstr "Fokusni qidiruv satriga örnatadi"
 
 #: base/timetrackerwidget.cpp:207
-#, fuzzy, kde-format
-#| msgid "Stop &All Timers"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Stop &All Timers"
-msgstr "Hamma taymerlarni &toʻxtatish"
+msgstr "&Barça taymerlarni töxtatiş"
 
 #: base/timetrackerwidget.cpp:208
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Stops all of the active timers"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Barça faol taymerlarni töxtatadi"
 
 #: base/timetrackerwidget.cpp:209
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "Stops all of the active timers"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Barça faol taymerlarni töxtatadi"
 
 #: base/timetrackerwidget.cpp:217
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Track Active Applications"
-msgstr ""
+msgstr "Faol ilovalarni kuzatiş"
 
 #: base/timetrackerwidget.cpp:219
 #, kde-format
@@ -333,6 +335,7 @@ msgid ""
 "Auto-creates and updates tasks when the focus of the current window has "
 "changed"
 msgstr ""
+"Joriy oyna fokusi özgarganda vazifalarni avtomatik yaratadi va yangilaydi"
 
 #: base/timetrackerwidget.cpp:222
 #, kde-format
@@ -342,76 +345,75 @@ msgid ""
 "enabled, a new task will be created with the title of the window as its name "
 "and will be started. If there already exists such an task it will be started."
 msgstr ""
+"Uşbu amal yoqilganda oyna fokusi birinçi marta özgarsa, oyna sarlavhasi nomi "
+"bilan yangi vazifa yaratiladi va işga tuşiriladi. Agar bunday vazifa "
+"allaqaçon mavjud bölsa, u işga tuşiriladi."
 
 #: base/timetrackerwidget.cpp:233
-#, fuzzy, kde-format
-#| msgid "New Task"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&New Task..."
-msgstr "Yangi vazifa"
+msgstr "&Yangi vazifa..."
 
 #: base/timetrackerwidget.cpp:234
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Creates new top level task"
-msgstr ""
+msgstr "Yangi yuqori darajadagi vazifa yaratadi"
 
 #: base/timetrackerwidget.cpp:235
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "This will create a new top level task."
-msgstr ""
+msgstr "Bu yangi yuqori darajadagi vazifa yaratadi."
 
 #: base/timetrackerwidget.cpp:243
-#, fuzzy, kde-format
-#| msgid "New &Subtask..."
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "New &Subtask..."
-msgstr "Yangi &tub vazifa..."
+msgstr "Yangi &quyi vazifa..."
 
 #: base/timetrackerwidget.cpp:244
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Creates a new subtask to the current selected task"
-msgstr ""
+msgstr "Joriy tanlangan vazifaga yangi quyi vazifa yaratadi"
 
 #: base/timetrackerwidget.cpp:245
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "This will create a new subtask to the current selected task."
-msgstr ""
+msgstr "Bu joriy tanlangan vazifaga yangi quyi vazifa yaratadi."
 
 #: base/timetrackerwidget.cpp:253
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Delete"
-msgstr "Ajratuvchi"
+msgstr "&Öçiriş"
 
 #: base/timetrackerwidget.cpp:254
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Deletes selected task"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Tanlangan vazifani öçiradi"
 
 #: base/timetrackerwidget.cpp:255
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "This will delete the selected task(s) and all subtasks."
-msgstr ""
+msgstr "Bu tanlangan vazifa(lar)ni va barça quyi vazifalarni öçiradi."
 
 #: base/timetrackerwidget.cpp:263
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "&Properties"
-msgstr ""
+msgstr "&Xossalari"
 
 #: base/timetrackerwidget.cpp:264
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit name or description for selected task"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Tanlangan vazifaning nomi yoki tavsifini tahrirlaş"
 
 #: base/timetrackerwidget.cpp:266
 #, kde-format
@@ -420,20 +422,20 @@ msgid ""
 "This will bring up a dialog box where you may edit the parameters for the "
 "selected task."
 msgstr ""
+"Bu tanlangan vazifa parametrlarini tahrirlaşingiz mumkin bölgan muloqot "
+"oynasini oçadi."
 
 #: base/timetrackerwidget.cpp:275
-#, fuzzy, kde-format
-#| msgid "Edit Task"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "Edit &Time..."
-msgstr "Vazifani tahrirlash"
+msgstr "&Vaqtni tahrirlaş..."
 
 #: base/timetrackerwidget.cpp:276
-#, fuzzy, kde-format
-#| msgid "Delete selected task"
+#, kde-format
 msgctxt "@info:tooltip"
 msgid "Edit time for selected task"
-msgstr "Tanlangan vazifani olib tashlash"
+msgstr "Tanlangan vazifa vaqtini tahrirlaş"
 
 #: base/timetrackerwidget.cpp:278
 #, kde-format
@@ -442,63 +444,59 @@ msgid ""
 "This will bring up a dialog box where you may edit the times for the "
 "selected task."
 msgstr ""
+"Bu tanlangan vazifa vaqtlarini tahrirlaşingiz mumkin bölgan muloqot oynasini "
+"oçadi."
 
 #: base/timetrackerwidget.cpp:287
-#, fuzzy, kde-format
-#| msgid "&Mark as Complete"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mark as Complete"
-msgstr "&Bajarilgan deb belgilash"
+msgstr "&Tugallangan deb belgilaş"
 
 #: base/timetrackerwidget.cpp:295
-#, fuzzy, kde-format
-#| msgid "&Mark as Incomplete"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Mark as Incomplete"
-msgstr "Bajaril&magan deb belgilash"
+msgstr "&Tugallanmagan deb belgilaş"
 
 #: base/timetrackerwidget.cpp:303
-#, fuzzy, kde-format
-#| msgid "&Export"
+#, kde-format
 msgctxt "@action:inmenu"
 msgid "&Export..."
-msgstr "&Eksport qilish"
+msgstr "&Eksport qiliş..."
 
 #: base/timetrackerwidget.cpp:310
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import Tasks From &Planner..."
-msgstr ""
+msgstr "&Planner dan vazifalarni import qiliş..."
 
 #: base/timetrackerwidget.cpp:322
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Show Searchbar"
-msgstr ""
+msgstr "Qidiruv satrini körsatiş"
 
 #: base/timetrackerwidget.cpp:450
-#, fuzzy, kde-format
-#| msgid "Behavior"
+#, kde-format
 msgctxt "@title:tab"
 msgid "Behavior"
-msgstr "Xususiyatlar"
+msgstr "Xulq-atvor"
 
 #: base/timetrackerwidget.cpp:453
 #, kde-format
 msgctxt "@title:tab"
 msgid "Appearance"
-msgstr ""
+msgstr "Taşqi köriniş"
 
 #: base/timetrackerwidget.cpp:456
-#, fuzzy, kde-format
-#| msgid "Storage"
+#, kde-format
 msgctxt "@title:tab"
 msgid "Storage"
-msgstr "Saqlash"
+msgstr "Saqlovçi"
 
 #: base/timetrackerwidget.cpp:494
-#, fuzzy, kde-format
-#| msgid "New Task"
+#, kde-format
 msgctxt "@title:window"
 msgid "New Task"
 msgstr "Yangi vazifa"
@@ -510,6 +508,8 @@ msgid ""
 "There is no history yet. Start and stop a task and you will have an entry in "
 "your history."
 msgstr ""
+"Hali tarix yöq. Vazifani boşlang va töxtating, şunda tarixingizda yozuv "
+"paydo böladi."
 
 #: base/timetrackerwidget.cpp:581
 #, kde-format
@@ -517,34 +517,35 @@ msgid ""
 "Do you really want to reset the time to zero for all tasks? This will delete "
 "the entire history."
 msgstr ""
+"Haqiqatan ham barça vazifalar uçun vaqtni nolga tiklaşni istaysizmi? Bu "
+"butun tarixni öçiradi."
 
 #: base/timetrackerwidget.cpp:583
-#, fuzzy, kde-format
-#| msgid "Confirmation Required"
+#, kde-format
 msgctxt "@title:window"
 msgid "Confirmation Required"
-msgstr "Tasdiqlash talab qilinadi"
+msgstr "Tasdiqlaş talab qilinadi"
 
 #: base/timetrackerwidget.cpp:584
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@action:button"
 msgid "Reset All Times"
-msgstr "Hamma taymerlarni &toʻxtatish"
+msgstr "Barça vaqtlarni tiklaş"
 
 #: base/timetrackerwidget.cpp:772
 #, kde-format
 msgid "Save failed, most likely because the file could not be locked."
-msgstr ""
+msgstr "Saqlaş amalga oşmadi, ehtimol faylni qulflab bölmaganligi sababli."
 
 #: base/timetrackerwidget.cpp:774
 #, kde-format
 msgid "Could not modify calendar resource."
-msgstr "Kalendar manbasini oʻzgartirib boʻlmadi."
+msgstr "Taqvim manbasini özgartirib bölmadi."
 
 #: base/timetrackerwidget.cpp:776
 #, kde-format
 msgid "Out of memory--could not create object."
-msgstr "Obʼekt yaratilmadi--xotira yetishmaydi."
+msgstr "Xotira yetarli emas — obyektni yaratib bölmadi."
 
 #: base/timetrackerwidget.cpp:778
 #, kde-format
@@ -554,22 +555,22 @@ msgstr "UID topilmadi."
 #: base/timetrackerwidget.cpp:780
 #, kde-format
 msgid "Invalidate date--format is YYYY-MM-DD."
-msgstr ""
+msgstr "Sana yaroqsiz — format: YYYY-OO-KK."
 
 #: base/timetrackerwidget.cpp:782
 #, kde-format
 msgid "Invalid time--format is YYYY-MM-DDTHH:MM:SS."
-msgstr ""
+msgstr "Vaqt yaroqsiz — format: YYYY-OO-KKTSS:DD:SS."
 
 #: base/timetrackerwidget.cpp:784
 #, kde-format
 msgid "Invalid task duration--must be greater than zero."
-msgstr ""
+msgstr "Vazifa davomiyligi yaroqsiz — noldan katta bölişi kerak."
 
 #: base/timetrackerwidget.cpp:786
 #, kde-format
 msgid "Invalid error number: %1"
-msgstr "Noaniq xato raqami: %1"
+msgstr "Xato raqami yaroqsiz: %1"
 
 #: base/timetrackerwidget.cpp:1010
 #, kde-format
@@ -579,16 +580,20 @@ msgid ""
 "with creating your first task - enter it into the field where you see "
 "\"Search or add task\"."
 msgstr ""
+"Bu ktimetracker — KDE ning vaqtingizni kuzatişga yordam beradigan dasturi. "
+"Eng yaxşisi, birinçi vazifangizni yaratişdan boşlang — uni «Vazifa qidiriş "
+"yoki qöşiş» yozuvi turgan maydonga kiriting."
 
 #: base/timetrackerwidget.cpp:1017
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "You have already created a task. You can now start and stop timing."
 msgstr ""
+"Siz allaqaçon vazifa yaratdingiz. Endi vaqt hisobini boşlaşingiz va "
+"töxtatişingiz mumkin."
 
 #: base/tray.cpp:84
-#, fuzzy, kde-format
-#| msgid ", ..."
+#, kde-format
 msgctxt "ellipsis to truncate long list of tasks"
 msgid ", ..."
 msgstr ", ..."
@@ -597,158 +602,150 @@ msgstr ", ..."
 #, kde-format
 msgctxt "@title:menu"
 msgid "Columns"
-msgstr ""
+msgstr "Ustunlar"
 
 #: dialogs/edittimedialog.cpp:28
-#, fuzzy, kde-format
-#| msgid "Edit Task"
+#, kde-format
 msgctxt "@title:window"
 msgid "Edit Task Time"
-msgstr "Vazifani tahrirlash"
+msgstr "Vazifa vaqtini tahrirlaş"
 
 #: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:42
-#, fuzzy, kde-format
-#| msgid "Task"
+#, kde-format
 msgctxt "@title:group"
 msgid "Task"
 msgstr "Vazifa"
 
 #: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:51
-#, fuzzy, kde-format
-#| msgid "Task Name"
+#, kde-format
 msgid "Task Name:"
-msgstr "Vazifa nomi"
+msgstr "Vazifa nomi:"
 
 #: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:56
 #, kde-format
 msgid "Task Description:"
-msgstr ""
+msgstr "Vazifa tavsifi:"
 
 #: dialogs/edittimedialog.cpp:57
 #, kde-format
 msgctxt "@title:group"
 msgid "Time Editing"
-msgstr ""
+msgstr "Vaqtni tahrirlaş"
 
 #: dialogs/edittimedialog.cpp:65
 #, kde-format
 msgid "Current Time:"
-msgstr ""
+msgstr "Joriy vaqt:"
 
 #: dialogs/edittimedialog.cpp:68
-#, fuzzy, kde-format
-#| msgid " min"
+#, kde-format
 msgctxt "@item:valuesuffix Change Time By: ... minute(s)"
 msgid " minute"
 msgid_plural " minutes"
-msgstr[0] " daq"
+msgstr[0] " daqiqa"
+msgstr[1] " daqiqa"
 
 #: dialogs/edittimedialog.cpp:74
 #, kde-format
 msgid "Change Time By:"
-msgstr ""
+msgstr "Vaqtni şunga özgartiriş:"
 
 #: dialogs/edittimedialog.cpp:78
 #, kde-format
 msgid "Time After Change:"
-msgstr ""
+msgstr "Özgartirişdan keyingi vaqt:"
 
 #: dialogs/edittimedialog.cpp:83
-#, fuzzy, kde-format
-#| msgid "Log history"
+#, kde-format
 msgctxt "@action:button"
 msgid "Edit History..."
-msgstr "Log tarixi"
+msgstr "Tarixni tahrirlaş..."
 
 #: dialogs/edittimedialog.cpp:84
 #, kde-format
 msgid "To change this task's time, you have to edit its event history"
 msgstr ""
+"Uşbu vazifa vaqtini özgartiriş uçun uning hodisalar tarixini tahrirlaşingiz "
+"kerak"
 
 #: dialogs/exportdialog.cpp:79
-#, fuzzy, kde-format
-#| msgid "Export to:"
+#, kde-format
 msgctxt "@title:window"
 msgid "Export to File"
-msgstr "Eksport qilish:"
+msgstr "Faylga eksport qiliş"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, combodecimalminutes)
 #: dialogs/exportdialog.cpp:98 dialogs/exportdialog.ui:184
-#, fuzzy, kde-format
-#| msgid "Decimal"
+#, kde-format
 msgctxt "format to display times"
 msgid "Decimal"
-msgstr "Oʻnlik"
+msgstr "Önlik"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, combosessiontimes)
 #: dialogs/exportdialog.cpp:118 dialogs/exportdialog.ui:203
-#, fuzzy, kde-format
+#, kde-format
 msgid "Session Times"
-msgstr "Seans vaqti"
+msgstr "Seans vaqtlari"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboalltasks)
 #: dialogs/exportdialog.cpp:119 dialogs/exportdialog.ui:212
 #, kde-format
 msgid "All Tasks"
-msgstr "Hamma vazifalar"
+msgstr "Barça vazifalar"
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, ExportDialog)
 #: dialogs/exportdialog.ui:21
-#, fuzzy, kde-format
-#| msgid "&Export"
+#, kde-format
 msgid "Export"
-msgstr "&Eksport qilish"
+msgstr "Eksport qiliş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpPreview)
 #: dialogs/exportdialog.ui:33
-#, fuzzy, kde-format
-#| msgid "Export Progress"
+#, kde-format
 msgid "Export Preview"
-msgstr "Eksport qilish jarayoni"
+msgstr "Eksportni oldindan köriş"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnToClipboard)
 #: dialogs/exportdialog.ui:57
-#, fuzzy, kde-format
-#| msgid "Copy &History to Clipboard"
+#, kde-format
 msgid "Copy to Clipboard"
-msgstr "Tarixni &xotiraga saqlash"
+msgstr "Almaşiş buferiga nusxalaş"
 
 #. i18n: ectx: property (text), widget (QPushButton, btnSaveAs)
 #: dialogs/exportdialog.ui:67
 #, kde-format
 msgid "Save As..."
-msgstr ""
+msgstr "Boşqa nom bilan saqlaş..."
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpReportType)
 #: dialogs/exportdialog.ui:82
 #, kde-format
 msgid "Report Type"
-msgstr ""
+msgstr "Hisobot turi"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioTimesCsv)
 #: dialogs/exportdialog.ui:88
 #, kde-format
 msgid "Times as CSV"
-msgstr ""
+msgstr "Vaqtlarni CSV sifatida"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioHistoryCsv)
 #: dialogs/exportdialog.ui:98
 #, kde-format
 msgid "History as CSV"
-msgstr ""
+msgstr "Tarixni CSV sifatida"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioEventLogCsv)
 #: dialogs/exportdialog.ui:105
-#, fuzzy, kde-format
-#| msgid "&Export to CSV File..."
+#, kde-format
 msgid "Event Log as CSV"
-msgstr "CSV fayliga &eksport qilish"
+msgstr "Hodisalar jurnalini CSV sifatida"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioTimesText)
 #: dialogs/exportdialog.ui:112
 #, kde-format
 msgid "Times as Text"
-msgstr ""
+msgstr "Vaqtlarni matn sifatida"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, grpDateRange)
 #: dialogs/exportdialog.ui:125
@@ -757,24 +754,26 @@ msgid ""
 "An inclusive date range for reporting on time card history.  Not enabled "
 "when reporting on totals."
 msgstr ""
+"Vaqt kartasi tarixi böyiça hisobot beriş uçun sanalar oraliği. Umumiy "
+"yakunlar böyiça hisobotda faol emas."
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpDateRange)
 #: dialogs/exportdialog.ui:128
 #, kde-format
 msgid "Date Range"
-msgstr ""
+msgstr "Sanalar oraliği"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1)
 #: dialogs/exportdialog.ui:134
 #, kde-format
 msgid "From:"
-msgstr "Boshi:"
+msgstr "Dan:"
 
 #. i18n: ectx: property (text), widget (QLabel, textLabel1_2)
 #: dialogs/exportdialog.ui:157
 #, kde-format
 msgid "To:"
-msgstr "Oxiri:"
+msgstr "Gaça:"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, combodecimalminutes)
 #: dialogs/exportdialog.ui:189
@@ -784,27 +783,27 @@ msgstr "Soat:Daqiqa"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, combosessiontimes)
 #: dialogs/exportdialog.ui:198
-#, fuzzy, kde-format
+#, kde-format
 msgid "All Times"
-msgstr "Hamma taymerlarni &toʻxtatish"
+msgstr "Barça vaqtlar"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, comboalltasks)
 #: dialogs/exportdialog.ui:217
-#, fuzzy, kde-format
+#, kde-format
 msgid "Only Selected"
-msgstr "Tanlangan vazifa"
+msgstr "Faqat tanlanganlar"
 
 #. i18n: ectx: property (whatsThis), widget (QGroupBox, grpDelimiter)
 #: dialogs/exportdialog.ui:231
 #, kde-format
 msgid "The character used to separate one field from another in the output."
-msgstr ""
+msgstr "Çiqişda bir maydonni boşqasidan ajratiş uçun işlatiladigan belgi."
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpDelimiter)
 #: dialogs/exportdialog.ui:234
 #, kde-format
 msgid "Delimiter"
-msgstr "Ajratuvchi"
+msgstr "Ajratkiç"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioComma)
 #: dialogs/exportdialog.ui:240
@@ -816,20 +815,18 @@ msgstr "Vergul"
 #: dialogs/exportdialog.ui:250
 #, kde-format
 msgid "Semicolon"
-msgstr "Nuqta vergul"
+msgstr "Nuqtali vergul"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioOther)
 #: dialogs/exportdialog.ui:257
-#, fuzzy, kde-format
-#| msgid "Other:"
+#, kde-format
 msgctxt "user can set an user defined delimiter"
 msgid "Other:"
-msgstr "Boshqa:"
+msgstr "Boşqa:"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioTab)
 #: dialogs/exportdialog.ui:264
-#, fuzzy, kde-format
-#| msgid "Tab"
+#, kde-format
 msgctxt "tabulator delimiter"
 msgid "Tab"
 msgstr "Tab"
@@ -838,19 +835,19 @@ msgstr "Tab"
 #: dialogs/exportdialog.ui:271
 #, kde-format
 msgid "Space"
-msgstr "Boʻsh joy"
+msgstr "Böş joy"
 
 #. i18n: ectx: property (text), widget (QLabel, quotesLabel)
 #: dialogs/exportdialog.ui:315
-#, fuzzy, kde-format
+#, kde-format
 msgid "Quotes:"
-msgstr "Iqtibos:"
+msgstr "Qoştirnoqlar:"
 
 #. i18n: ectx: property (whatsThis), widget (QComboBox, cboQuote)
 #: dialogs/exportdialog.ui:334
 #, kde-format
 msgid "All fields are quoted in the output."
-msgstr ""
+msgstr "Çiqişda barça maydonlar qoştirnoqqa olinadi."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cboQuote)
 #: dialogs/exportdialog.ui:338
@@ -870,45 +867,42 @@ msgid "Task"
 msgstr "Vazifa"
 
 #: dialogs/historydialog.cpp:87
-#, fuzzy, kde-format
-#| msgid "Total Time"
+#, kde-format
 msgid "StartTime"
-msgstr "Umumiy vaqt"
+msgstr "BoşlanişVaqti"
 
 #: dialogs/historydialog.cpp:87
-#, fuzzy, kde-format
-#| msgid "Time"
+#, kde-format
 msgid "EndTime"
-msgstr "Vaqt"
+msgstr "TugaşVaqti"
 
 #: dialogs/historydialog.cpp:87
-#, fuzzy, kde-format
-#| msgid "Comma"
+#, kde-format
 msgid "Comment"
-msgstr "Vergul"
+msgstr "Izoh"
 
 #: dialogs/historydialog.cpp:128
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "You can change this task's comment, start time and end time."
 msgstr ""
+"Uşbu vazifaning izohini, boşlaniş va tugaş vaqtini özgartirişingiz mumkin."
 
 #: dialogs/historydialog.cpp:179 dialogs/historydialog.cpp:199
 #, kde-format
 msgid "This is not a valid Date/Time."
-msgstr ""
+msgstr "Bu haqiqiy sana/vaqt emas."
 
 #: dialogs/historydialog.cpp:255
 #, kde-format
 msgid "Please select a task to delete."
-msgstr ""
+msgstr "Iltimos, öçiriş uçun vazifani tanlang."
 
 #. i18n: ectx: property (windowTitle), widget (QDialog, HistoryDialog)
 #: dialogs/historydialog.ui:21
-#, fuzzy, kde-format
-#| msgid "Log history"
+#, kde-format
 msgid "Edit History"
-msgstr "Log tarixi"
+msgstr "Tarixni tahrirlaş"
 
 #: dialogs/taskpropertiesdialog.cpp:48
 #, kde-format
@@ -917,28 +911,30 @@ msgid ""
 "<p>Enter the name of the task here. You can choose it freely.</p>\n"
 "<p><i>Example:</i> phone with mother</p>"
 msgstr ""
+"<p>Bu yerga vazifa nomini kiriting. Uni erkin tanlaşingiz mumkin.</p>\n"
+"<p><i>Masalan:</i> oyim bilan telefonlaşuv</p>"
 
 #: dialogs/taskpropertiesdialog.cpp:59
 #, kde-format
 msgctxt "@title:group"
 msgid "Auto Tracking"
-msgstr ""
+msgstr "Avtomatik kuzatiş"
 
 #: dialogs/taskpropertiesdialog.cpp:86
 #, kde-format
 msgctxt "order number of desktop: 1, 2, ..."
 msgid "%1."
-msgstr ""
+msgstr "%1."
 
 #: export/export.cpp:49
 #, kde-format
 msgid "Could not open \"%1\"."
-msgstr "'%1' faylini ochib boʻlmadi."
+msgstr "\"%1\" ni oçib bölmadi."
 
 #: export/totalsastext.cpp:67
-#, fuzzy, kde-format
+#, kde-format
 msgid "Task Totals"
-msgstr "Vazifa natijalari"
+msgstr "Vazifalar yakunlari"
 
 #: export/totalsastext.cpp:70
 #, kde-format
@@ -946,8 +942,7 @@ msgid "Time"
 msgstr "Vaqt"
 
 #: export/totalsastext.cpp:101
-#, fuzzy, kde-format
-#| msgid "Total"
+#, kde-format
 msgctxt "total time of all tasks"
 msgid "Total"
 msgstr "Jami"
@@ -955,7 +950,7 @@ msgstr "Jami"
 #: export/totalsastext.cpp:103
 #, kde-format
 msgid "No tasks."
-msgstr "Vazifalar yoʻq."
+msgstr "Vazifalar yöq."
 
 #. i18n: ectx: Menu (clock)
 #: ktimetrackerui.rc:23
@@ -971,180 +966,171 @@ msgstr "&Vazifa"
 
 #. i18n: ectx: Menu (settings)
 #: ktimetrackerui.rc:40
-#, fuzzy, kde-format
+#, kde-format
 msgid "&Settings"
-msgstr "Koʻrsatish moslamalari"
+msgstr "&Moslamalar"
 
 #. i18n: ectx: ToolBar (mainToolBar)
 #: ktimetrackerui.rc:45
 #, kde-format
 msgid "Main Toolbar"
-msgstr ""
+msgstr "Asosiy asboblar paneli"
 
 #. i18n: ectx: ToolBar (taskToolBar)
 #: ktimetrackerui.rc:54
-#, fuzzy, kde-format
-#| msgid "Task"
+#, kde-format
 msgid "Tasks"
-msgstr "Vazifa"
+msgstr "Vazifalar"
 
 #: main.cpp:88 model/event.cpp:153 model/eventsmodel.cpp:112
 #, kde-format
 msgid "KTimeTracker"
-msgstr ""
+msgstr "KTimeTracker"
 
 #: main.cpp:90
 #, kde-format
 msgid "KDE Time tracker tool"
-msgstr ""
+msgstr "KDE vaqt hisoblagič vositasi"
 
 #: main.cpp:92
 #, kde-format
 msgid "Copyright © 1997-2019 KTimeTracker developers"
-msgstr ""
+msgstr "Mualliflik huquqi © 1997-2019 KTimeTracker işlab çiquvçilari"
 
 #: main.cpp:96
 #, kde-format
 msgctxt "@info:credit"
 msgid "Alexander Potashev"
-msgstr ""
+msgstr "Alexander Potashev"
 
 #: main.cpp:97
-#, fuzzy, kde-format
-#| msgid "Current Maintainer"
+#, kde-format
 msgctxt "@info:credit"
 msgid "Current Maintainer (since 2019)"
-msgstr "Joriy taʼminlovchi"
+msgstr "Joriy kuzatuvçi (2019-yildan)"
 
 #: main.cpp:99
 #, kde-format
 msgctxt "@info:credit"
 msgid "Thorsten Stärk"
-msgstr ""
+msgstr "Thorsten Stärk"
 
 #: main.cpp:99
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer (2006-2012)"
-msgstr ""
+msgstr "Kuzatuvçi (2006–2012)"
 
 #: main.cpp:100
 #, kde-format
 msgctxt "@info:credit"
 msgid "Mark Bucciarelli"
-msgstr ""
+msgstr "Mark Bucciarelli"
 
 #: main.cpp:101
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer (2005-2006)"
-msgstr ""
+msgstr "Kuzatuvçi (2005–2006)"
 
 #: main.cpp:103
 #, kde-format
 msgctxt "@info:credit"
 msgid "Jesper Pedersen"
-msgstr ""
+msgstr "Jesper Pedersen"
 
 #: main.cpp:103
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer (2000-2005)"
-msgstr ""
+msgstr "Kuzatuvçi (2000–2005)"
 
 #: main.cpp:104
 #, kde-format
 msgctxt "@info:credit"
 msgid "Sirtaj Singh Kang"
-msgstr ""
+msgstr "Sirtaj Singh Kang"
 
 #: main.cpp:104
-#, fuzzy, kde-format
-#| msgid "Original Author"
+#, kde-format
 msgctxt "@info:credit"
 msgid "Original Author"
-msgstr "Birinchi muallif"
+msgstr "Birinçi muallif"
 
 #: main.cpp:105
 #, kde-format
 msgctxt "@info:credit"
 msgid "Mathias Soeken"
-msgstr ""
+msgstr "Mathias Soeken"
 
 #: main.cpp:105
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer (in 2007)"
-msgstr ""
+msgstr "Işlab çiquvçi (2007-yil)"
 
 #: main.cpp:106
 #, kde-format
 msgctxt "@info:credit"
 msgid "Kalle Dalheimer"
-msgstr ""
+msgstr "Kalle Dalheimer"
 
 #: main.cpp:106
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer (1999-2000)"
-msgstr ""
+msgstr "Işlab çiquvçi (1999–2000)"
 
 #: main.cpp:107
 #, kde-format
 msgctxt "@info:credit"
 msgid "Allen Winter"
-msgstr ""
+msgstr "Allen Winter"
 
 #: main.cpp:107 main.cpp:108
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer"
-msgstr ""
+msgstr "Dasturçi"
 
 #: main.cpp:108
 #, kde-format
 msgctxt "@info:credit"
 msgid "David Faure"
-msgstr ""
+msgstr "David Faure"
 
 #: main.cpp:120
-#, fuzzy, kde-format
-#| msgid "The iCalendar file to open"
+#, kde-format
 msgctxt "@info:shell"
 msgid "Path or URL to iCalendar file to open."
-msgstr "Ochish uchun iCalendar fayli"
+msgstr "Oçiş uçun iCalendar faylining yöli yoki URL manzili."
 
 #: model/tasksmodel.cpp:19
-#, fuzzy, kde-format
-#| msgid "Task Name"
+#, kde-format
 msgctxt "@title:column"
 msgid "Task Name"
 msgstr "Vazifa nomi"
 
 #: model/tasksmodel.cpp:20
-#, fuzzy, kde-format
-#| msgid "Session Time"
+#, kde-format
 msgctxt "@title:column"
 msgid "Session Time"
 msgstr "Seans vaqti"
 
 #: model/tasksmodel.cpp:21
-#, fuzzy, kde-format
-#| msgid "Time"
+#, kde-format
 msgctxt "@title:column"
 msgid "Time"
 msgstr "Vaqt"
 
 #: model/tasksmodel.cpp:22
-#, fuzzy, kde-format
-#| msgid "Total Session Time"
+#, kde-format
 msgctxt "@title:column"
 msgid "Total Session Time"
-msgstr "Seansning umumiy vaqti"
+msgstr "Umumiy seans vaqti"
 
 #: model/tasksmodel.cpp:23
-#, fuzzy, kde-format
-#| msgid "Total Time"
+#, kde-format
 msgctxt "@title:column"
 msgid "Total Time"
 msgstr "Umumiy vaqt"
@@ -1153,20 +1139,19 @@ msgstr "Umumiy vaqt"
 #, kde-format
 msgctxt "@title:column"
 msgid "Priority"
-msgstr ""
+msgstr "Ustuvorlik"
 
 #: model/tasksmodel.cpp:25
-#, fuzzy, kde-format
+#, kde-format
 msgctxt "@title:column"
 msgid "Percent Complete"
-msgstr "&Bajarilgan deb belgilash"
+msgstr "Bajariliş foizi"
 
 #: model/tasksmodel.cpp:175 model/tasksmodel.cpp:268
-#, fuzzy, kde-format
-#| msgid "Enter the name of the task here. This name is for your eyes only."
+#, kde-format
 msgctxt "@info:whatsthis"
 msgid "The task name is what you call the task, it can be chosen freely."
-msgstr "Bu yerda vazifa nomini koʻrsating. Bu nom faqat siz uchun."
+msgstr "Vazifa nomi — bu vazifaga beradigan nomingiz, uni erkin tanlaş mumkin."
 
 #: model/tasksmodel.cpp:179 model/tasksmodel.cpp:272
 #, kde-format
@@ -1174,6 +1159,8 @@ msgctxt "@info:whatsthis"
 msgid ""
 "The session time is the time since you last chose \"Start New Session\"."
 msgstr ""
+"Seans vaqti — oxirgi marta «Yangi seansni boşlaş» ni tanlaganingizdan beri "
+"ötgan vaqt."
 
 #: model/tasksmodel.cpp:276
 #, kde-format
@@ -1181,18 +1168,20 @@ msgctxt "@info:whatsthis"
 msgid ""
 "The total session time is the session time of this task and all its subtasks."
 msgstr ""
+"Umumiy seans vaqti — uşbu vazifa va uning barça quyi vazifalarining seans "
+"vaqti."
 
 #: model/tasksmodel.cpp:280
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The total time is the time of this task and all its subtasks."
-msgstr ""
+msgstr "Umumiy vaqt — uşbu vazifa va uning barça quyi vazifalarining vaqti."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enabled)
 #: settings/cfgbehavior.ui:21
 #, kde-format
 msgid "Detect desktop as idle after:"
-msgstr ""
+msgstr "Iş stolini şundan söng harakatsiz deb aniqlaş:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_autoSavePeriod)
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_period)
@@ -1205,19 +1194,19 @@ msgstr " daq"
 #: settings/cfgbehavior.ui:41
 #, kde-format
 msgid "Minimum desktop active time:"
-msgstr ""
+msgstr "Minimal iş stoli faollik vaqti:"
 
 #. i18n: ectx: property (suffix), widget (QSpinBox, kcfg_minActiveTime)
 #: settings/cfgbehavior.ui:48
 #, kde-format
 msgid " sec"
-msgstr ""
+msgstr " soniya"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_promptDelete)
 #: settings/cfgbehavior.ui:61
 #, kde-format
 msgid "Prompt before deleting tasks"
-msgstr "Vazifalarni olib tashlashdan oldin soʻrash"
+msgstr "Vazifalarni öçirişdan oldin söraş"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_uniTasking)
 #: settings/cfgbehavior.ui:68
@@ -1226,31 +1215,33 @@ msgid ""
 "Unitasking - allow only one task to be timed at a time. Does not stop any "
 "timer."
 msgstr ""
+"Yagona vazifa — bir vaqtning özida faqat bitta vazifa vaqtini hisoblaşga "
+"ruxsat beriş. Heç qanday taymerni töxtatmaydi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_uniTasking)
 #: settings/cfgbehavior.ui:71
 #, kde-format
 msgid "Allow only one timer at a time"
-msgstr ""
+msgstr "Bir vaqtda faqat bitta taymerga ruxsat beriş"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_trayIcon)
 #: settings/cfgbehavior.ui:78
 #, kde-format
 msgid "Place an icon to the system tray"
-msgstr ""
+msgstr "Tizim trayiga nişonça joylaştiriş"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: settings/cfgdisplay.ui:34
 #, kde-format
 msgctxt "title of group box, general options"
 msgid "General"
-msgstr ""
+msgstr "Umumiy"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_decimalFormat)
 #: settings/cfgdisplay.ui:40
-#, fuzzy, kde-format
+#, kde-format
 msgid "Decimal number format"
-msgstr "Vaqtning koʻrinishi"
+msgstr "Önlik son formati"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_configPDA)
 #: settings/cfgdisplay.ui:47
@@ -1260,42 +1251,42 @@ msgid ""
 "precious. It will disable the search bar and every click will pop up a "
 "context menu."
 msgstr ""
+"Agar sensorli ekraningiz bölsa va ekran maydoni qimmatli bölsa, buni "
+"tanlang. Bu qidiruv satrini öçiradi va har bir bosişda kontekst menyusi "
+"oçiladi."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_configPDA)
 #: settings/cfgdisplay.ui:50
-#, fuzzy, kde-format
-#| msgid "Confirmation Required"
+#, kde-format
 msgctxt ""
 "Choose this if you have a touchscreen and your screen real estate is "
 "precious."
 msgid "Configuration for PDA"
-msgstr "Tasdiqlash talab qilinadi"
+msgstr "PDA uçun moslama"
 
 #. i18n: ectx: property (title), widget (QGroupBox, windowTitleGroupBox)
 #: settings/cfgdisplay.ui:60
 #, kde-format
 msgid "Window Title"
-msgstr ""
+msgstr "Oyna sarlavhasi"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_windowTitleCurrentFile)
 #: settings/cfgdisplay.ui:69
 #, kde-format
 msgid "Currently opened file"
-msgstr ""
+msgstr "Hozir oçiq fayl"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_windowTitleCurrentTask)
 #: settings/cfgdisplay.ui:76
-#, fuzzy, kde-format
-#| msgid "Total Session Time"
+#, kde-format
 msgid "Current Task and Session Time"
-msgstr "Seansning umumiy vaqti"
+msgstr "Joriy vazifa va seans vaqti"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
 #: settings/cfgdisplay.ui:86
-#, fuzzy, kde-format
-#| msgid "Columns displayed:"
+#, kde-format
 msgid "Columns Displayed"
-msgstr "Koʻrsatiladigan ustunlar:"
+msgstr "Körsatiladigan ustunlar"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_displaySessionTime)
 #: settings/cfgdisplay.ui:92
@@ -1305,47 +1296,45 @@ msgstr "Seans vaqti"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_displayTime)
 #: settings/cfgdisplay.ui:99
-#, fuzzy, kde-format
-#| msgid "Total task time"
+#, kde-format
 msgid "Cumulative task time"
-msgstr "Vazifaning umumiy vaqti"
+msgstr "Yiğindi vazifa vaqti"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_displayTotalSessionTime)
 #: settings/cfgdisplay.ui:106
 #, kde-format
 msgid "Total session time"
-msgstr "Seansning umumiy vaqti"
+msgstr "Umumiy seans vaqti"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_displayTotalTime)
 #: settings/cfgdisplay.ui:113
 #, kde-format
 msgid "Total task time"
-msgstr "Vazifaning umumiy vaqti"
+msgstr "Umumiy vazifa vaqti"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_displayPriority)
 #: settings/cfgdisplay.ui:120
 #, kde-format
 msgid "Priority"
-msgstr ""
+msgstr "Ustuvorlik"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_displayPercentComplete)
 #: settings/cfgdisplay.ui:127
-#, fuzzy, kde-format
+#, kde-format
 msgid "Percent complete"
-msgstr "&Bajarilgan deb belgilash"
+msgstr "Bajariliş foizi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_autoSave)
 #: settings/cfgstorage.ui:33
-#, fuzzy, kde-format
-#| msgid "Save tasks every"
+#, kde-format
 msgid "Save tasks every:"
-msgstr "Vazifalarni saqlash"
+msgstr "Vazifalarni har şunda saqlaş:"
 
 #: widgets/searchline.cpp:23
 #, kde-format
 msgctxt "@info:placeholder"
 msgid "Search or add task"
-msgstr ""
+msgstr "Vazifa qidiriş yoki qöşiş"
 
 #: widgets/searchline.cpp:25
 #, kde-format
@@ -1355,367 +1344,37 @@ msgid ""
 "filter. Then, only tasks that match your input are shown. As soon as you "
 "press Enter, your input is used as name to create a new task."
 msgstr ""
+"Bu birlaştirilgan maydon. Enter tugmasini bosmaguningizça, u filtr sifatida "
+"işlaydi. Şunda faqat kiritganingizga mos keladigan vazifalar körsatiladi. "
+"Enter tugmasini bosişingiz bilan kiritgan matningiz yangi vazifa yaratiş "
+"uçun nom sifatida işlatiladi."
 
 #: widgets/taskswidget.cpp:128
 #, kde-format
 msgctxt "@item:inmenu Task progress"
 msgid "%1 %"
-msgstr ""
+msgstr "%1 %"
 
 #: widgets/taskswidget.cpp:139
 #, kde-format
 msgctxt "@item:inmenu Task priority"
 msgid "unspecified"
-msgstr ""
+msgstr "körsatilmagan"
 
 #: widgets/taskswidget.cpp:142
 #, kde-format
 msgctxt "@item:inmenu Task priority"
 msgid "1 (highest)"
-msgstr ""
+msgstr "1 (eng yuqori)"
 
 #: widgets/taskswidget.cpp:145
 #, kde-format
 msgctxt "@item:inmenu Task priority"
 msgid "5 (medium)"
-msgstr ""
+msgstr "5 (örta)"
 
 #: widgets/taskswidget.cpp:148
 #, kde-format
 msgctxt "@item:inmenu Task priority"
 msgid "9 (lowest)"
-msgstr ""
-
-#, fuzzy
-#~| msgid "&Export"
-#~ msgid "CSV Export"
-#~ msgstr "&Eksport qilish"
-
-#~ msgid "&Edit..."
-#~ msgstr "&Tahrirlash..."
-
-#, fuzzy
-#~| msgid "Edit Task"
-#~ msgid "Add/Edit a task"
-#~ msgstr "Vazifani tahrirlash"
-
-#, fuzzy
-#~ msgid "Delete"
-#~ msgstr "Ajratuvchi"
-
-#, fuzzy
-#~| msgid "Could not open \"%1\"."
-#~ msgid "Could not save."
-#~ msgstr "'%1' faylini ochib boʻlmadi."
-
-#, fuzzy
-#~ msgctxt "@action:button"
-#~ msgid "E&xport to Clipboard"
-#~ msgstr "Natijalarni klipbordga olish"
-
-#, fuzzy
-#~| msgid "&Export"
-#~ msgid "&Import"
-#~ msgstr "&Eksport qilish"
-
-#, fuzzy
-#~ msgid "&Export Times..."
-#~ msgstr "CSV fayliga &eksport qilish"
-
-#, fuzzy
-#~ msgid "Export &History..."
-#~ msgstr "Tar&ixni CSV fayliga eksport qilish"
-
-#, fuzzy
-#~| msgid "The file where Karm will write the data."
-#~ msgid "The file where KTimeTracker will write the data."
-#~ msgstr "Karm maʼlumotlarni yozib qoʻyadigan fayl."
-
-#, fuzzy
-#~| msgid "Delete selected task"
-#~ msgid "Delete task <taskid>"
-#~ msgstr "Tanlangan vazifani olib tashlash"
-
-#, fuzzy
-#~| msgid "Delete selected task"
-#~ msgid "Start timer for task <taskid>"
-#~ msgstr "Tanlangan vazifani olib tashlash"
-
-#, fuzzy
-#~| msgid "Delete selected task"
-#~ msgid "Stop timer for task <taskid>"
-#~ msgstr "Tanlangan vazifani olib tashlash"
-
-#, fuzzy
-#~| msgid "Space"
-#~ msgid "Save"
-#~ msgstr "Boʻsh joy"
-
-#, fuzzy
-#~| msgid "Configure KArm..."
-#~ msgid "Configure ktimetracker"
-#~ msgstr "KArm moslamasi..."
-
-#, fuzzy
-#~ msgid "Settings"
-#~ msgstr "Koʻrsatish moslamalari"
-
-#, fuzzy
-#~| msgid "Print Dialog"
-#~ msgid "Dialog"
-#~ msgstr "Bosib chiqarish oynasi"
-
-#, fuzzy
-#~ msgid "delete"
-#~ msgstr "Ajratuvchi"
-
-#, fuzzy
-#~| msgid "Successfully saved tasks and history"
-#~ msgid "Successfully saved file "
-#~ msgstr "Vazifalar va tarix muvaffaqiyatli saqlandi"
-
-#~ msgctxt "abbreviation for hours"
-#~ msgid " hr. "
-#~ msgstr " soat "
-
-#~ msgctxt "abbreviation for minutes"
-#~ msgid " min. "
-#~ msgstr " daqiqa "
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 5"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 4"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 3"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 2"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 1"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 8"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 9"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 6"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 7"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 10"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 12"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 17"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 11"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 16"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 13"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 18"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 14"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 19"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 15"
-#~ msgstr "Ish stolida"
-
-#, fuzzy
-#~| msgid "In Desktop"
-#~ msgid "Desktop 20"
-#~ msgstr "Ish stolida"
-
-#~ msgid "Task &name:"
-#~ msgstr "&Vazifa nomi:"
-
-#~ msgid "&Time:"
-#~ msgstr "&Vaqt:"
-
-#, fuzzy
-#~| msgid "&Session time: "
-#~ msgid "&Session time:"
-#~ msgstr "&Seans vaqti: "
-
-#, fuzzy
-#~| msgid "Total Time"
-#~ msgid "Start/Stop Timer"
-#~ msgstr "Umumiy vaqt"
-
-#~ msgid "Session: %1"
-#~ msgstr "Seans: %1"
-
-#, fuzzy
-#~| msgid "Total: %1"
-#~ msgctxt "total time of all tasks"
-#~ msgid "Total: %1"
-#~ msgstr "Jami: %1"
-
-#~ msgid "Session"
-#~ msgstr "Seans"
-
-#~ msgid "Task History"
-#~ msgstr "Vazifa tarixi"
-
-#~ msgid "From %1 to %2"
-#~ msgstr "%1'dan %2'ga"
-
-#~ msgid "Printed on: %1"
-#~ msgstr "Bosib chiqarilgan: %1"
-
-#~ msgid "Selected Task"
-#~ msgstr "Tanlangan vazifa"
-
-#~ msgid "Summarize per week"
-#~ msgstr "Har haftalik hisoblash"
-
-#, fuzzy
-#~ msgid "Totals only"
-#~ msgstr "Faqat natijalar"
-
-#~ msgid "KArm"
-#~ msgstr "KArm"
-
-#, fuzzy
-#~| msgid "Display"
-#~ msgctxt "settings page for customizing user interface"
-#~ msgid "Display"
-#~ msgstr "Koʻrsatish"
-
-#~ msgid "Task History\n"
-#~ msgstr "Vazifa tarixi\n"
-
-#~ msgid "Sum"
-#~ msgstr "Jami"
-
-#, fuzzy
-#~ msgid "Total Sum"
-#~ msgstr "Jami"
-
-#~ msgid "Task Name "
-#~ msgstr "Vazifa nomi "
-
-#~ msgid "KArm - %1"
-#~ msgstr "KArm - %1"
-
-#, fuzzy
-#~| msgid "&New..."
-#~ msgctxt "creating a new task"
-#~ msgid "&New..."
-#~ msgstr "Ya&ngi..."
-
-#~ msgid "Export &History to CSV File..."
-#~ msgstr "Tar&ixni CSV fayliga eksport qilish"
-
-#~ msgid "Log history"
-#~ msgstr "Log tarixi"
-
-#, fuzzy
-#~| msgid "Behavior"
-#~ msgid "BehaviorPage"
-#~ msgstr "Xususiyatlar"
-
-#, fuzzy
-#~| msgid "Display"
-#~ msgid "DisplayPage"
-#~ msgstr "Koʻrsatish"
-
-#, fuzzy
-#~| msgid "Storage"
-#~ msgid "StoragePage"
-#~ msgstr "Saqlash"
-
-#~ msgid "Preferences"
-#~ msgstr "Moslash"
-
-#~ msgid "Behavior Settings"
-#~ msgstr "Xususiyatlar moslamasi"
-
-#~ msgid "Display Settings"
-#~ msgstr "Koʻrsatish moslamalari"
-
-#~ msgid "Storage Settings"
-#~ msgstr "Saqlash moslamalari"
-
-#~ msgid "iCalendar file:"
-#~ msgstr "iCalendar fayli:"
-
-#, fuzzy
-#~ msgid "Show history"
-#~ msgstr "Log tarixi"
-
-#~ msgid "File \"%1\" not found."
-#~ msgstr "'%1' fayli topilmadi."
-
-#, fuzzy
-#~ msgid "&Copy Session Time to Clipboard"
-#~ msgstr "Tarixni &xotiraga saqlash"
-
-#~ msgid "&Import/Export"
-#~ msgstr "&Import/Eksport qilish"
-
-#~ msgid "Copy This Task"
-#~ msgstr "Ushbu vazifadan nusxa olish"
-
-#~ msgid "Copy All Tasks"
-#~ msgstr "Hamma vazifalardan nusxa olish"
-
-#, fuzzy
-#~ msgid "Copy Session Time to Clipboard"
-#~ msgstr "Tarixni &xotiraga saqlash"
+msgstr "9 (eng past)"
