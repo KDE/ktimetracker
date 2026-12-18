@@ -4,13 +4,14 @@
 # Viesturs Zarins <viesturs.zarins@mii.lu.lv>, 2008, 2010.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: ktimetracker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-11-22 01:06+0000\n"
-"PO-Revision-Date: 2024-10-28 17:08+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -37,7 +38,7 @@ msgid ""
 "Apply the idle time since %1 to all active\n"
 "timers and keep them running."
 msgstr ""
-"Pielietot dīkstāves laiku kopš %1 visiem aktīvajiem\n"
+"Piemērot dīkstāves laiku kopš %1 visiem aktīvajiem\n"
 "taimeriem un tos neapturēt."
 
 #: base/idletimedetector.cpp:61
@@ -50,7 +51,7 @@ msgstr "Turpināt laika skaitīšanu"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Stop timing and revert back to the time at %1"
-msgstr "Apturēt skaitīšanu un atgriezties atpakaļ laikā uz %1."
+msgstr "Apturēt skaitīšanu un atgriezties pie laika %1"
 
 #: base/idletimedetector.cpp:64
 #, kde-format
@@ -88,17 +89,17 @@ msgid ""
 "any lock file related to its name from ~/.kde/share/apps/kabc/lock/ "
 msgstr ""
 "Kļūda jauna darba saglabāšanā. Jūsu izmaiņas nav saglabātas. "
-"Pārliecinieties, ka varat rediģēt savu „iCalendar“ datni. Aizveriet visas "
-"programmas, kas izmanto šo datni un izdzēsiet visus jūsu datnes rediģēšanas "
-"slēgšanas datnes no „~/.kde/share/apps/kabc/lock/“ "
+"Pārliecinieties, ka varat rediģēt savu „iCalendar“ datni. Aizveriet arī "
+"visas programmas, kas izmanto šo datni, un izdzēsiet visas ar tās nosaukumu "
+"saistītās slēgšanas datnes no „~/.kde/share/apps/kabc/lock/“ "
 
 #: base/taskview.cpp:197
 #, kde-format
 msgid ""
 "Your virtual desktop number is too high, desktop tracking will not work."
 msgstr ""
-"Jūsu virtuālās darbvirsmas skaitlis ir pārāk liels, tāpēc darbvirsmas "
-"izsekošana nestrādās"
+"Jūsu virtuālās darbvirsmas numurs ir pārāk liels, tāpēc darbvirsmas "
+"izsekošana nedarbosies."
 
 #: base/taskview.cpp:273
 #, kde-format
@@ -124,9 +125,9 @@ msgid ""
 "any lock file related to its name from ~/.kde/share/apps/kabc/lock/"
 msgstr ""
 "Kļūda jauna darba saglabāšanā. Jūsu izmaiņas nav saglabātas. "
-"Pārliecinieties, ka varat rediģēt savu „iCalendar“ datni. Kā arī aizveriet "
-"visas programmas, kas izmanto šo datni un izdzēsiet visus jūsu datnes "
-"rediģēšanas slēgšanas datnes no „~/.kde/share/apps/kabc/lock/“"
+"Pārliecinieties, ka varat rediģēt savu „iCalendar“ datni. Aizveriet arī "
+"visas programmas, kas izmanto šo datni, un izdzēsiet visas ar tās nosaukumu "
+"saistītās slēgšanas datnes no „~/.kde/share/apps/kabc/lock/“"
 
 #: base/taskview.cpp:395
 #, kde-format
@@ -143,7 +144,7 @@ msgstr "Rediģēt darbu"
 #: base/taskview.cpp:444 base/taskview.cpp:485 base/taskview.cpp:507
 #, kde-format
 msgid "No task selected."
-msgstr "Nav atlasīts neviens darbs"
+msgstr "Nav atlasīts neviens darbs."
 
 #: base/taskview.cpp:490
 #, kde-format
@@ -158,7 +159,7 @@ msgstr ""
 #, kde-format
 msgctxt "@title:window"
 msgid "Deleting Task"
-msgstr "Dzēš darbu"
+msgstr "Darba dzēšana"
 
 #: base/timetrackerstorage.cpp:126
 #, kde-format
@@ -169,7 +170,7 @@ msgstr "Kļūda, ielādējot „%1“: neizdevās atrast vecāku (uid=%2)"
 #, kde-format
 msgctxt "%1=lock file path"
 msgid "Could not write lock file \"%1\". Disk full?"
-msgstr "Nevarēja ierakstīt slēgtu datni „%1“. Vai diskā trūkst vietas?"
+msgstr "Nevarēja ierakstīt slēgšanas datni „%1“. Vai diskā trūkst vietas?"
 
 #: base/timetrackerstorage.cpp:236
 #, kde-format
@@ -231,7 +232,7 @@ msgstr "&Atiestatīt visus laikus"
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Resets all times"
-msgstr "Atiestatīt visus laikus"
+msgstr "Atiestata visus laikus"
 
 #: base/timetrackerwidget.cpp:165
 #, kde-format
@@ -240,7 +241,7 @@ msgid ""
 "This will reset the session and total time to 0 for all tasks, to restart "
 "from scratch."
 msgstr ""
-"Attiestatīs visu darbu sesijas no kopējo laiku uz 0, lai sāktu no sākuma."
+"Atiestatīs visu darbu sesijas un kopējo laiku uz 0, lai sāktu no sākuma."
 
 #: base/timetrackerwidget.cpp:172
 #, kde-format
@@ -267,8 +268,8 @@ msgstr ""
 "Sāks skaitīt laiku izvēlētajam darbam.\n"
 "Iespējams skaitīt laiku vairākiem darbiem uzreiz.\n"
 "\n"
-"Varat sākt skaitīt laiku darbiem arī ar dubultklišķi uz tiem. Tomēr tas "
-"apturēs visu citu darbu laika atskaiti."
+"Varat sākt skaitīt laiku darbiem arī ar dubultklikšķi uz tiem. Tomēr tas "
+"apturēs visu citu darbu laika skaitīšanu."
 
 #: base/timetrackerwidget.cpp:189
 #, kde-format
@@ -346,7 +347,7 @@ msgid ""
 "enabled, a new task will be created with the title of the window as its name "
 "and will be started. If there already exists such an task it will be started."
 msgstr ""
-"Ja logs kļūst aktīvs pirmo reizi un ir ieslēgts šis iestatījumus, izveidos "
+"Ja logs kļūst aktīvs pirmo reizi un ir ieslēgts šis iestatījums, izveidos "
 "jaunu darbu, kura nosaukums būs loga nosaukums. Ja tāds darbs jau pastāv, to "
 "sāks."
 
@@ -378,7 +379,7 @@ msgstr "Jauns a&pakšdarbs..."
 #, kde-format
 msgctxt "@info:tooltip"
 msgid "Creates a new subtask to the current selected task"
-msgstr "Izveidot pašreizējam darbam jaunu apakšdarbu"
+msgstr "Izveido pašreizējam darbam jaunu apakšdarbu"
 
 #: base/timetrackerwidget.cpp:245
 #, kde-format
@@ -442,7 +443,7 @@ msgctxt "@info:whatsthis"
 msgid ""
 "This will bring up a dialog box where you may edit the times for the "
 "selected task."
-msgstr "Atvērs logu, kurā varēsit rediģēt atlasītā darba parametrus."
+msgstr "Atvērs logu, kurā varēsit rediģēt atlasītā darba laikus."
 
 #: base/timetrackerwidget.cpp:287
 #, kde-format
@@ -466,7 +467,7 @@ msgstr "&Eksportēt..."
 #, kde-format
 msgctxt "@action:inmenu"
 msgid "Import Tasks From &Planner..."
-msgstr "Importēt darbus no &plānotāja..."
+msgstr "Importēt darbus no &Planner..."
 
 #: base/timetrackerwidget.cpp:322
 #, kde-format
@@ -644,7 +645,7 @@ msgstr[2] " minūšu"
 #: dialogs/edittimedialog.cpp:74
 #, kde-format
 msgid "Change Time By:"
-msgstr "Mainīt laiku pa:"
+msgstr "Mainīt laiku par:"
 
 #: dialogs/edittimedialog.cpp:78
 #, kde-format
@@ -660,13 +661,13 @@ msgstr "Rediģēt vēsturi..."
 #: dialogs/edittimedialog.cpp:84
 #, kde-format
 msgid "To change this task's time, you have to edit its event history"
-msgstr "Lai izmainītu darba nosaukumu, jārediģē tā notikuma vēsture"
+msgstr "Lai izmainītu šī darba laiku, jārediģē tā notikumu vēsture"
 
 #: dialogs/exportdialog.cpp:79
 #, kde-format
 msgctxt "@title:window"
 msgid "Export to File"
-msgstr "Eksporta uz datni"
+msgstr "Eksportēt uz datni"
 
 #. i18n: ectx: property (text), item, widget (QComboBox, combodecimalminutes)
 #: dialogs/exportdialog.cpp:98 dialogs/exportdialog.ui:184
@@ -715,13 +716,13 @@ msgstr "Saglabāt kā..."
 #: dialogs/exportdialog.ui:82
 #, kde-format
 msgid "Report Type"
-msgstr "Ziņot par tipu"
+msgstr "Atskaites tips"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioTimesCsv)
 #: dialogs/exportdialog.ui:88
 #, kde-format
 msgid "Times as CSV"
-msgstr "Laiks kā CSV"
+msgstr "Laiki kā CSV"
 
 #. i18n: ectx: property (text), widget (QRadioButton, radioHistoryCsv)
 #: dialogs/exportdialog.ui:98
@@ -748,8 +749,8 @@ msgid ""
 "An inclusive date range for reporting on time card history.  Not enabled "
 "when reporting on totals."
 msgstr ""
-"Datumu diapazons, par kuru veidot vēstures kartītes atskaiti. Nav ieslēgts, "
-"veidojot kopējo vēsturi."
+"Iekļaujošs datumu diapazons laika kartītes vēstures atskaitei. Nav pieejams, "
+"veidojot kopsummu atskaiti."
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpDateRange)
 #: dialogs/exportdialog.ui:128
@@ -791,7 +792,7 @@ msgstr "Tikai atlasītie"
 #: dialogs/exportdialog.ui:231
 #, kde-format
 msgid "The character used to separate one field from another in the output."
-msgstr "Rakstzīme, lai izvadē atdalītu vienu laiku no cita."
+msgstr "Rakstzīme, kas izvadē atdala vienu lauku no cita."
 
 #. i18n: ectx: property (title), widget (QGroupBox, grpDelimiter)
 #: dialogs/exportdialog.ui:234
@@ -841,7 +842,7 @@ msgstr "Pēdiņas:"
 #: dialogs/exportdialog.ui:334
 #, kde-format
 msgid "All fields are quoted in the output."
-msgstr "Visi izvadītie lauki tiks ielikti pēdiņās:"
+msgstr "Visi izvadītie lauki tiks ielikti pēdiņās."
 
 #. i18n: ectx: property (text), item, widget (QComboBox, cboQuote)
 #: dialogs/exportdialog.ui:338
@@ -988,7 +989,7 @@ msgstr "KDE laika uzskaites rīks"
 #: main.cpp:92
 #, kde-format
 msgid "Copyright © 1997-2019 KTimeTracker developers"
-msgstr "Autortiesības © 1997—2019 „KTimeTracker“ izstrādātāji"
+msgstr "Autortiesības © 1997–2019 „KTimeTracker“ izstrādātāji"
 
 #: main.cpp:96
 #, kde-format
@@ -1012,7 +1013,7 @@ msgstr "Thorsten Stärk"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer (2006-2012)"
-msgstr "Uzturētājs (2006—2012)"
+msgstr "Uzturētājs (2006–2012)"
 
 #: main.cpp:100
 #, kde-format
@@ -1024,7 +1025,7 @@ msgstr "Mark Bucciarelli"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer (2005-2006)"
-msgstr "Uzturētājs (2005—2006)"
+msgstr "Uzturētājs (2005–2006)"
 
 #: main.cpp:103
 #, kde-format
@@ -1036,7 +1037,7 @@ msgstr "Jesper Pedersen"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Maintainer (2000-2005)"
-msgstr "Uzturētājs (2000—2005)"
+msgstr "Uzturētājs (2000–2005)"
 
 #: main.cpp:104
 #, kde-format
@@ -1072,7 +1073,7 @@ msgstr "Kalle Dalheimer"
 #, kde-format
 msgctxt "@info:credit"
 msgid "Developer (1999-2000)"
-msgstr "Izstrādātājs (1999—2000)"
+msgstr "Izstrādātājs (1999–2000)"
 
 #: main.cpp:107
 #, kde-format
@@ -1120,7 +1121,7 @@ msgstr "Laiks"
 #, kde-format
 msgctxt "@title:column"
 msgid "Total Session Time"
-msgstr "Kopējas sesijas laiks"
+msgstr "Kopējais sesijas laiks"
 
 #: model/tasksmodel.cpp:23
 #, kde-format
@@ -1166,7 +1167,7 @@ msgstr ""
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid "The total time is the time of this task and all its subtasks."
-msgstr "Kopējais laiks i šī darba un visu tā apakšdarbu laiks."
+msgstr "Kopējais laiks ir šī darba un visu tā apakšdarbu laiks."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_enabled)
 #: settings/cfgbehavior.ui:21
@@ -1197,7 +1198,7 @@ msgstr " sek."
 #: settings/cfgbehavior.ui:61
 #, kde-format
 msgid "Prompt before deleting tasks"
-msgstr "Pirms darba dzēšanas, vaicāt apstiprinājumu"
+msgstr "Pirms darba dzēšanas vaicāt apstiprinājumu"
 
 #. i18n: ectx: property (whatsThis), widget (QCheckBox, kcfg_uniTasking)
 #: settings/cfgbehavior.ui:68
@@ -1226,7 +1227,7 @@ msgstr "Pievienot ikonu sistēmas ikonu joslai"
 #, kde-format
 msgctxt "title of group box, general options"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_decimalFormat)
 #: settings/cfgdisplay.ui:40
@@ -1258,7 +1259,7 @@ msgstr "PDA konfigurācija"
 #: settings/cfgdisplay.ui:60
 #, kde-format
 msgid "Window Title"
-msgstr "Loka virsraksts"
+msgstr "Loga virsraksts"
 
 #. i18n: ectx: property (text), widget (QRadioButton, kcfg_windowTitleCurrentFile)
 #: settings/cfgdisplay.ui:69
@@ -1294,7 +1295,7 @@ msgstr "Kopējais darbu laiks"
 #: settings/cfgdisplay.ui:106
 #, kde-format
 msgid "Total session time"
-msgstr "Kopējas sesijas laiks"
+msgstr "Kopējais sesijas laiks"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_displayTotalTime)
 #: settings/cfgdisplay.ui:113
@@ -1312,7 +1313,7 @@ msgstr "Prioritāte"
 #: settings/cfgdisplay.ui:127
 #, kde-format
 msgid "Percent complete"
-msgstr "Procenti pabeigts"
+msgstr "Pabeigtība procentuāli"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_autoSave)
 #: settings/cfgstorage.ui:33
@@ -1334,9 +1335,9 @@ msgid ""
 "filter. Then, only tasks that match your input are shown. As soon as you "
 "press Enter, your input is used as name to create a new task."
 msgstr ""
-"Šis ir kombinēts lauks. Ja vien jūs nenospiežat „Enter“, tas darbojas kā "
-"filtrs. Nospiežot „Enter“, tas izveido jaunu darbu ar ievadīto tekstu kā tā "
-"nosaukumu."
+"Šis ir kombinēts lauks. Kamēr nenospiežat „Enter“, tas darbojas kā filtrs — "
+"tiek rādīti tikai ievadītajam atbilstošie darbi. Tiklīdz nospiežat „Enter“, "
+"ievadītais teksts tiek izmantots kā jauna darba nosaukums."
 
 #: widgets/taskswidget.cpp:128
 #, kde-format
