@@ -14,4 +14,5 @@ target_sources(ktt-dialogs
 target_link_libraries(ktt-dialogs
     PRIVATE
     ktt-deps
+    ktt-general
 )

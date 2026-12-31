@@ -1,6 +1,7 @@
 /*
     SPDX-FileCopyrightText: 2003 Tomas Pospisek <tpo@sourcepole.ch>
     SPDX-FileCopyrightText: 2019 Alexander Potashev <aspotashev@gmail.com>
+    SPDX-FileCopyrightText: 2026 Jason C. Hammons <jason@hammons.llc>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -9,34 +10,43 @@
 
 #include <QTimer>
 
-#ifdef Q_OS_LINUX
-#include <KWindowSystem>
-#include <KX11Extras>
-#endif // Q_OS_LINUX
+#include <algorithm>
 
 #include "ktimetracker.h"
 #include "ktt_debug.h"
 
-DesktopTracker::DesktopTracker()
-    : m_desktopCount(numDesktops)
+DesktopTracker::DesktopTracker(DesktopBackend *backend, QObject *parent)
+    : QObject(parent)
     , m_timer(new QTimer(this))
+    , m_backend(backend)
 {
-#ifdef Q_OS_LINUX
-    if (KWindowSystem::isPlatformX11()) {
-        // currentDesktop will return 0 if no window manager is started
-        m_previousDesktop = std::max(KX11Extras::currentDesktop() - 1, 0);
-        m_desktop = std::max(KX11Extras::currentDesktop() - 1, 0);
-        numDesktops = KX11Extras::numberOfDesktops();
+    if (m_backend) {
+        // currentDesktop() returns -1 if the current desktop cannot be determined;
+        // desktops beyond maxDesktops are not tracked
+        int currentDesktop = m_backend->currentDesktop();
+        if (currentDesktop < 0 || currentDesktop >= maxDesktops) {
+            currentDesktop = 0;
+        }
+        m_previousDesktop = currentDesktop;
+        m_desktop = currentDesktop;
         // Setup desktop change handling
-        connect(KX11Extras::self(), &KX11Extras::currentDesktopChanged, this, &DesktopTracker::handleDesktopChange);
+        connect(m_backend, &DesktopBackend::desktopChanged, this, &DesktopTracker::handleDesktopChange);
     }
-#endif
     m_timer->setSingleShot(true);
     connect(m_timer, &QTimer::timeout, this, &DesktopTracker::changeTimers);
 }
 
 void DesktopTracker::handleDesktopChange(int desktop)
 {
+    // Do not track desktops beyond the supported range: stop the tasks of the
+    // desktop we are leaving, but do not start new ones
+    if (desktop >= maxDesktops) {
+        for (Task *task : m_desktopTracker[m_previousDesktop]) {
+            Q_EMIT leftActiveDesktop(task);
+        }
+        m_timer->stop();
+        return;
+    }
     m_desktop = desktop;
 
     // If user changes back and forth between desktops rapidly and frequently,
@@ -48,7 +58,7 @@ void DesktopTracker::handleDesktopChange(int desktop)
 
 void DesktopTracker::changeTimers()
 {
-    --m_desktop; // desktopTracker starts with 0 for desktop 1
+    // m_desktop is a 0-based position
     // notify start all tasks setup for running on desktop
 
     // stop trackers for m_previousDesktop
@@ -66,9 +76,8 @@ void DesktopTracker::changeTimers()
 
 QString DesktopTracker::startTracking()
 {
-#ifdef Q_OS_LINUX
-    if (KWindowSystem::isPlatformX11()) {
-        int currentDesktop = KX11Extras::currentDesktop() - 1;
+    if (m_backend) {
+        int currentDesktop = m_backend->currentDesktop();
         if (currentDesktop < 0) {
             currentDesktop = 0;
         }
@@ -81,7 +90,6 @@ QString DesktopTracker::startTracking()
             Q_EMIT reachedActiveDesktop(task);
         }
     }
-#endif
     return QString();
 }
 
@@ -96,15 +104,11 @@ void DesktopTracker::registerForDesktops(Task *task, DesktopList desktopList)
             if (tit != v->end()) {
                 m_desktopTracker[i].erase(tit);
             }
-#ifdef Q_OS_LINUX
-            if (KWindowSystem::isPlatformX11()) {
-                // if the task was previously tracking this desktop then
-                // emit a signal that is not tracking it any more
-                if (i == KX11Extras::currentDesktop() - 1) {
-                    Q_EMIT leftActiveDesktop(task);
-                }
+            // if the task was previously tracking this desktop then
+            // emit a signal that is not tracking it any more
+            if (m_backend && i == m_backend->currentDesktop()) {
+                Q_EMIT leftActiveDesktop(task);
             }
-#endif
         }
         qCDebug(KTT_LOG) << "Leaving function, desktopList.size=0";
         return;
@@ -128,15 +132,11 @@ void DesktopTracker::registerForDesktops(Task *task, DesktopList desktopList)
                 if (tit != v.end()) {
                     // not in start vector any more
                     v.erase(tit); // so we delete it from desktopTracker
-#ifdef Q_OS_LINUX
-                    if (KWindowSystem::isPlatformX11()) {
-                        // if the task was previously tracking this desktop then
-                        // emit a signal that is not tracking it any more
-                        if (i == KX11Extras::currentDesktop() - 1) {
-                            Q_EMIT leftActiveDesktop(task);
-                        }
+                    // if the task was previously tracking this desktop then
+                    // emit a signal that is not tracking it any more
+                    if (m_backend && i == m_backend->currentDesktop()) {
+                        Q_EMIT leftActiveDesktop(task);
                     }
-#endif
                 }
             }
         }

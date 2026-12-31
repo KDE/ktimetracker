@@ -1,8 +1,10 @@
 # SPDX-FileCopyrightText: 2024 Thiago Masato Costa Sueto <thiago.sueto@kde.org>
+# SPDX-FileCopyrightText: 2026 Jason C. Hammons <jason@hammons.llc>
 # SPDX-License-Identifier: BSD-2-Clause
 
 target_sources(ktt-general
     PRIVATE
+    desktopbackend.h
     desktoplist.h
     reportcriteria.h
 )
@@ -15,7 +17,9 @@ target_link_libraries(ktt-general
 target_sources(ktt-base
     PRIVATE
     ${ktt-dbus}
+    desktopbackend.cpp
     desktoptracker.cpp desktoptracker.h
+    kx11desktopbackend.cpp kx11desktopbackend.h
     focusdetector.cpp focusdetector.h
     idletimedetector.cpp idletimedetector.h
     ktimetrackerutility.cpp ktimetrackerutility.h

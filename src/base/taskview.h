@@ -1,6 +1,7 @@
 /*
     SPDX-FileCopyrightText: 2003 Scott Monachello <smonach@cox.net>
     SPDX-FileCopyrightText: 2019 Alexander Potashev <aspotashev@gmail.com>
+    SPDX-FileCopyrightText: 2026 Jason C. Hammons <jason@hammons.llc>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -19,6 +20,7 @@ class QSortFilterProxyModel;
 class QMenu;
 QT_END_NAMESPACE
 
+class DesktopBackend;
 class DesktopTracker;
 class IdleTimeDetector;
 class Task;
@@ -175,6 +177,7 @@ private: // member variables
     IdleTimeDetector *m_idleTimeDetector;
     QTimer *m_minuteTimer;
     QTimer *m_autoSaveTimer;
+    DesktopBackend *m_desktopBackend;
     DesktopTracker *m_desktopTracker;
 
     TimeTrackerStorage *m_storage;

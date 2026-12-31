@@ -1,6 +1,7 @@
 /*
     SPDX-FileCopyrightText: 2003 Tomas Pospisek <tpo@sourcepole.ch>
     SPDX-FileCopyrightText: 2019 Alexander Potashev <aspotashev@gmail.com>
+    SPDX-FileCopyrightText: 2026 Jason C. Hammons <jason@hammons.llc>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -11,6 +12,7 @@
 #include <QObject>
 #include <QVector>
 
+#include "desktopbackend.h"
 #include "desktoplist.h"
 
 QT_BEGIN_NAMESPACE
@@ -32,7 +34,12 @@ class DesktopTracker : public QObject
     Q_OBJECT
 
 public:
-    DesktopTracker();
+    /*!
+     * \a backend is the backend providing access to the virtual desktops, or
+     * nullptr if desktop tracking is not available on this platform. The
+     * backend is not owned by the DesktopTracker.
+     */
+    explicit DesktopTracker(DesktopBackend *backend, QObject *parent = nullptr);
     /**
      * Start time tracking of tasks by virtual desktop.
      *
@@ -41,10 +48,13 @@ public:
      */
     QString startTracking();
     void registerForDesktops(Task *task, DesktopList dl);
-    int numDesktops = 0;
+
+    /*!
+     * Returns the number of virtual desktops, queried from the backend on demand.
+     */
     int desktopCount() const
     {
-        return m_desktopCount;
+        return m_backend ? m_backend->desktopCount() : 0;
     }
 
 public Q_SLOTS:
@@ -58,14 +68,14 @@ Q_SIGNALS:
     void leftActiveDesktop(Task *task);
 
 private:
-    // define vectors for at most 16 virtual desktops
+    // define vectors for at most maxDesktops virtual desktops
     // E.g.: desktopTrackerStop[3] contains a vector with
     // all tasks to be notified, when switching to/from desk 3.
     TaskVector m_desktopTracker[maxDesktops];
     int m_previousDesktop = 0;
-    int m_desktopCount;
     int m_desktop = 0;
     QTimer *m_timer;
+    DesktopBackend *m_backend = nullptr; // not owned
 };
 
 #endif // KTIMETRACKER_DESKTOP_TRACKER_H

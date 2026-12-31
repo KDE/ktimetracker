@@ -1,6 +1,7 @@
 /*
     SPDX-FileCopyrightText: 2003 Scott Monachello <smonach@cox.net>
     SPDX-FileCopyrightText: 2019 Alexander Potashev <aspotashev@gmail.com>
+    SPDX-FileCopyrightText: 2026 Jason C. Hammons <jason@hammons.llc>
 
     SPDX-License-Identifier: GPL-2.0-or-later
 */
@@ -15,6 +16,7 @@
 
 #include <KMessageBox>
 
+#include "desktopbackend.h"
 #include "desktoptracker.h"
 #include "dialogs/exportdialog.h"
 #include "dialogs/historydialog.h"
@@ -73,7 +75,8 @@ TaskView::TaskView(QWidget *parent)
     connect(m_autoSaveTimer, &QTimer::timeout, this, &TaskView::save);
 
     // Connect desktop tracker events to task starting/stopping
-    m_desktopTracker = new DesktopTracker();
+    m_desktopBackend = DesktopBackend::createDesktopBackend(this);
+    m_desktopTracker = new DesktopTracker(m_desktopBackend, this);
     connect(m_desktopTracker, &DesktopTracker::reachedActiveDesktop, this, &TaskView::startTimerForNow);
     connect(m_desktopTracker, &DesktopTracker::leftActiveDesktop, this, &TaskView::stopTimerFor);
 }
@@ -333,7 +336,8 @@ void TaskView::minuteUpdate()
 
 void TaskView::newTask(const QString &caption, Task *parent)
 {
-    QPointer<TaskPropertiesDialog> dialog = new TaskPropertiesDialog(m_tasksWidget->parentWidget(), caption, QString(), QString(), DesktopList());
+    QPointer<TaskPropertiesDialog> dialog =
+        new TaskPropertiesDialog(m_tasksWidget->parentWidget(), caption, QString(), QString(), DesktopList(), m_desktopBackend);
 
     if (dialog->exec() == QDialog::Accepted) {
         QString taskName = i18n("Unnamed Task");
@@ -409,8 +413,12 @@ void TaskView::editTask()
     }
 
     auto oldDeskTopList = task->desktops();
-    QPointer<TaskPropertiesDialog> dialog =
-        new TaskPropertiesDialog(m_tasksWidget->parentWidget(), i18nc("@title:window", "Edit Task"), task->name(), task->description(), oldDeskTopList);
+    QPointer<TaskPropertiesDialog> dialog = new TaskPropertiesDialog(m_tasksWidget->parentWidget(),
+                                                                     i18nc("@title:window", "Edit Task"),
+                                                                     task->name(),
+                                                                     task->description(),
+                                                                     oldDeskTopList,
+                                                                     m_desktopBackend);
     if (dialog->exec() == QDialog::Accepted) {
         QString name = i18n("Unnamed Task");
         if (!dialog->name().isEmpty()) {

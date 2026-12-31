@@ -20,6 +20,9 @@ ecm_add_test(exportcsvtest.cpp LINK_LIBRARIES helpers)
 # ecm_add_test(plannerparsertest.cpp LINK_LIBRARIES helpers)
 ecm_add_test(tasktest.cpp LINK_LIBRARIES helpers)
 ecm_add_test(storagetest.cpp LINK_LIBRARIES helpers)
+# The desktop tracker needs ktt-base, where DesktopTracker and the desktop
+# backends live.
+ecm_add_test(desktoptrackertest.cpp TEST_NAME desktoptrackertest LINK_LIBRARIES helpers ktt-base)
 
 # The main window needs its GUI description, which the application reads out of
 # the Qt resource file, and ktt-base, which is where MainWindow lives.
