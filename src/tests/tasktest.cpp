@@ -18,6 +18,12 @@ class TaskTest : public QObject
 {
     Q_OBJECT
 
+public:
+    static void initMain()
+    {
+        isolateTestEnvironment();
+    }
+
 private Q_SLOTS:
     void testProperties();
     void testRefreshTimes();

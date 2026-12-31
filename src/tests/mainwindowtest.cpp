@@ -6,7 +6,6 @@
 
 #include <QApplication>
 #include <QFileInfo>
-#include <QStandardPaths>
 #include <QTest>
 
 #include <KStatusNotifierItem>
@@ -19,6 +18,12 @@
 class MainWindowTest : public QObject
 {
     Q_OBJECT
+
+public:
+    static void initMain()
+    {
+        isolateTestEnvironment();
+    }
 
 private Q_SLOTS:
     void initTestCase();
@@ -34,16 +39,6 @@ private:
 
 void MainWindowTest::initTestCase()
 {
-    // Send D-Bus to a socket that does not exist, before any window is built.
-    // The tray icon of the second test registers itself as a status notifier
-    // item, and on the session bus of a running desktop that puts an icon in
-    // the panel for as long as the test runs.
-    qputenv("DBUS_SESSION_BUS_ADDRESS", "unix:path=/ktimetracker-test-no-such-bus");
-
-    // The test switches the tray icon setting on and off, which must not end up
-    // in the config file of the user running the test.
-    QStandardPaths::setTestModeEnabled(true);
-
     // Qt ends an application when its last window closes, which would stop the
     // test run as soon as the first window is gone.
     qApp->setQuitOnLastWindowClosed(false);

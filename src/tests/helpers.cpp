@@ -6,7 +6,10 @@
 
 #include "helpers.h"
 
+#include <QStandardPaths>
+#include <QTemporaryDir>
 #include <QTemporaryFile>
+#include <QTest>
 #include <QTextStream>
 
 #include "base/taskview.h"
@@ -29,6 +32,50 @@ public:
 private:
     QString m_fileName;
 };
+
+void isolateTestEnvironment()
+{
+    static const QTemporaryDir home;
+    if (!home.isValid()) {
+        qFatal("failed to create a temporary home directory: %s", qPrintable(home.errorString()));
+    }
+
+    // Test mode alone is not enough: it uses ~/.qttest, which is inside the real home directory
+    // and keeps the files of one test run for the next one.
+    const QByteArray homePath = QFile::encodeName(home.path());
+    qputenv("HOME", homePath);
+    qputenv("XDG_CONFIG_HOME", QByteArray(homePath + "/config"));
+    qputenv("XDG_DATA_HOME", QByteArray(homePath + "/data"));
+    qputenv("XDG_CACHE_HOME", QByteArray(homePath + "/cache"));
+    qputenv("XDG_STATE_HOME", QByteArray(homePath + "/state"));
+
+    // The variables above have no effect on Windows, where test mode is what
+    // separates the test from the real settings.
+    QStandardPaths::setTestModeEnabled(true);
+
+    // A socket that does not exist. On the session bus of a running desktop,
+    // a tray icon created by a test would show up in the panel.
+    qputenv("DBUS_SESSION_BUS_ADDRESS", QByteArray("unix:path=" + homePath + "/no-such-bus"));
+
+#if defined(Q_OS_UNIX) && !defined(Q_OS_MACOS)
+    if (!qEnvironmentVariableIsSet("QT_QPA_PLATFORM")) {
+        qputenv("QT_QPA_PLATFORM", "offscreen");
+    }
+#endif
+}
+
+QUrl copyFixture(QObject *parent, const QString &name)
+{
+    QFile source(QFINDTESTDATA(QStringLiteral("data/") + name));
+    const QUrl url = createTempFile(parent);
+    QFile copy(url.toLocalFile());
+    if (url.isEmpty() || !source.open(QFile::ReadOnly) || !copy.open(QFile::WriteOnly)) {
+        return {};
+    }
+
+    const QByteArray content = source.readAll();
+    return copy.write(content) == content.size() ? url : QUrl();
+}
 
 QUrl createTempFile(QObject *parent)
 {

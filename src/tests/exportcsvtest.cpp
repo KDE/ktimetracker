@@ -17,6 +17,12 @@ class ExportCSVTest : public QObject
 {
     Q_OBJECT
 
+public:
+    static void initMain()
+    {
+        isolateTestEnvironment();
+    }
+
 private:
     ReportCriteria createRC(ReportCriteria::REPORTTYPE type);
 
