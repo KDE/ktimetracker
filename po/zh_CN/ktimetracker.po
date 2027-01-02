@@ -2,7 +2,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kdeorg\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2027-01-02 01:01+0000\n"
 "PO-Revision-Date: 2024-04-22 15:58\n"
 "Last-Translator: \n"
 "Language-Team: Chinese Simplified\n"
@@ -77,7 +77,7 @@ msgctxt "separator between task names"
 msgid ", "
 msgstr ", "
 
-#: base/taskview.cpp:102
+#: base/taskview.cpp:105
 #, kde-format
 msgid ""
 "Error storing new task. Your changes were not saved. Make sure you can edit "
@@ -88,29 +88,29 @@ msgstr ""
 "退出使用此文件的全部应用程序，并从 ~/.kde/share/apps/kabc/lock/ 删除与其名称"
 "相关的任何锁定文件"
 
-#: base/taskview.cpp:197
+#: base/taskview.cpp:200
 #, kde-format
 msgid ""
 "Your virtual desktop number is too high, desktop tracking will not work."
 msgstr "您的虚拟桌面过多，桌面追踪功能将无法工作。"
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgctxt "@info:progress"
 msgid "Stopping timers..."
 msgstr "正在停止计时器..."
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgid "Cancel"
 msgstr "取消"
 
-#: base/taskview.cpp:339 base/taskview.cpp:415
+#: base/taskview.cpp:343 base/taskview.cpp:423
 #, kde-format
 msgid "Unnamed Task"
 msgstr "未命名的任务"
 
-#: base/taskview.cpp:358
+#: base/taskview.cpp:362
 #, kde-format
 msgid ""
 "Error storing new task. Your changes were not saved. Make sure you can edit "
@@ -121,24 +121,24 @@ msgstr ""
 "使用此文件的全部应用程序，并从 ~/.kde/share/apps/kabc/lock/ 中删除所有与其名"
 "称相关的锁文件"
 
-#: base/taskview.cpp:395
+#: base/taskview.cpp:399
 #, kde-format
 msgctxt "@title:window"
 msgid "New Sub Task"
 msgstr "新建子任务"
 
-#: base/taskview.cpp:413
+#: base/taskview.cpp:417
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Task"
 msgstr "编辑任务"
 
-#: base/taskview.cpp:444 base/taskview.cpp:485 base/taskview.cpp:507
+#: base/taskview.cpp:452 base/taskview.cpp:493 base/taskview.cpp:515
 #, kde-format
 msgid "No task selected."
 msgstr "没有选择任务。"
 
-#: base/taskview.cpp:490
+#: base/taskview.cpp:498
 #, kde-format
 msgid ""
 "Are you sure you want to delete the selected task and its entire history?\n"
@@ -147,7 +147,7 @@ msgstr ""
 "您确定要删除所选任务及其全部历史记录吗？\n"
 "注意：所有子任务及其历史记录都将被删除。"
 
-#: base/taskview.cpp:494
+#: base/taskview.cpp:502
 #, kde-format
 msgctxt "@title:window"
 msgid "Deleting Task"
@@ -587,18 +587,18 @@ msgctxt "@title:window"
 msgid "Edit Task Time"
 msgstr "编辑任务时间"
 
-#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:42
+#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:43
 #, kde-format
 msgctxt "@title:group"
 msgid "Task"
 msgstr "任务"
 
-#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:51
+#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:52
 #, kde-format
 msgid "Task Name:"
 msgstr "任务名称："
 
-#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:56
+#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:57
 #, kde-format
 msgid "Task Description:"
 msgstr "任务描述："
@@ -875,7 +875,7 @@ msgstr "请选择要删除的任务。"
 msgid "Edit History"
 msgstr "编辑历史"
 
-#: dialogs/taskpropertiesdialog.cpp:48
+#: dialogs/taskpropertiesdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -885,13 +885,13 @@ msgstr ""
 "<p>在此输入任务名称。您可以自由选择它。</p>\n"
 "<p><i>示例：</i> 给妈妈打电话</p>"
 
-#: dialogs/taskpropertiesdialog.cpp:59
+#: dialogs/taskpropertiesdialog.cpp:60
 #, kde-format
 msgctxt "@title:group"
 msgid "Auto Tracking"
 msgstr "自动跟踪"
 
-#: dialogs/taskpropertiesdialog.cpp:86
+#: dialogs/taskpropertiesdialog.cpp:80
 #, kde-format
 msgctxt "order number of desktop: 1, 2, ..."
 msgid "%1."

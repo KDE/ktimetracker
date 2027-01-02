@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: ktimetracker\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2027-01-02 01:01+0000\n"
 "PO-Revision-Date: 2012-01-28 16:12-0800\n"
 "Last-Translator: Fumiaki Okushi <okushi@kde.gr.jp>\n"
 "Language-Team: Japanese <Kdeveloper@kde.gr.jp>\n"
@@ -84,7 +84,7 @@ msgctxt "separator between task names"
 msgid ", "
 msgstr ", "
 
-#: base/taskview.cpp:102
+#: base/taskview.cpp:105
 #, kde-format
 msgid ""
 "Error storing new task. Your changes were not saved. Make sure you can edit "
@@ -96,7 +96,7 @@ msgstr ""
 "ケーションを終了し、<filename>~/.kde/share/apps/kabc/lock/</filename> からそ"
 "の名前に関連するあらゆるロックファイルを削除してください。"
 
-#: base/taskview.cpp:197
+#: base/taskview.cpp:200
 #, fuzzy, kde-format
 #| msgid ""
 #| "Your virtual desktop number is too high, desktop tracking will not work"
@@ -104,23 +104,23 @@ msgid ""
 "Your virtual desktop number is too high, desktop tracking will not work."
 msgstr "仮想デスクトップの番号が大きすぎます。デスクトップの追跡はできません。"
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgctxt "@info:progress"
 msgid "Stopping timers..."
 msgstr ""
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgid "Cancel"
 msgstr ""
 
-#: base/taskview.cpp:339 base/taskview.cpp:415
+#: base/taskview.cpp:343 base/taskview.cpp:423
 #, kde-format
 msgid "Unnamed Task"
 msgstr "名前のないタスク"
 
-#: base/taskview.cpp:358
+#: base/taskview.cpp:362
 #, fuzzy, kde-format
 #| msgid ""
 #| "Error storing new task. Your changes were not saved. Make sure you can "
@@ -137,26 +137,26 @@ msgstr ""
 "ケーションを終了し、<filename>~/.kde/share/apps/kabc/lock/</filename> からそ"
 "の名前に関連するあらゆるロックファイルを削除してください。"
 
-#: base/taskview.cpp:395
+#: base/taskview.cpp:399
 #, fuzzy, kde-format
 #| msgid "New Sub Task"
 msgctxt "@title:window"
 msgid "New Sub Task"
 msgstr "新しいサブタスク"
 
-#: base/taskview.cpp:413
+#: base/taskview.cpp:417
 #, fuzzy, kde-format
 #| msgid "Edit Task"
 msgctxt "@title:window"
 msgid "Edit Task"
 msgstr "タスクを編集"
 
-#: base/taskview.cpp:444 base/taskview.cpp:485 base/taskview.cpp:507
+#: base/taskview.cpp:452 base/taskview.cpp:493 base/taskview.cpp:515
 #, kde-format
 msgid "No task selected."
 msgstr "タスクが選択されていません。"
 
-#: base/taskview.cpp:490
+#: base/taskview.cpp:498
 #, fuzzy, kde-format
 #| msgid ""
 #| "Are you sure you want to delete the selected task and its entire "
@@ -169,7 +169,7 @@ msgstr ""
 "本当に選択したタスクとその履歴全体を削除しますか？\n"
 "<note>サブタスクとその履歴もすべて削除されます。</note>"
 
-#: base/taskview.cpp:494
+#: base/taskview.cpp:502
 #, fuzzy, kde-format
 #| msgid "Deleting Task"
 msgctxt "@title:window"
@@ -700,19 +700,19 @@ msgctxt "@title:window"
 msgid "Edit Task Time"
 msgstr "タスクを編集"
 
-#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:42
+#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:43
 #, fuzzy, kde-format
 #| msgid "Task"
 msgctxt "@title:group"
 msgid "Task"
 msgstr "タスク"
 
-#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:51
+#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:52
 #, kde-format
 msgid "Task Name:"
 msgstr "タスク名:"
 
-#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:56
+#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:57
 #, kde-format
 msgid "Task Description:"
 msgstr ""
@@ -1001,7 +1001,7 @@ msgstr ""
 msgid "Edit History"
 msgstr "履歴の編集"
 
-#: dialogs/taskpropertiesdialog.cpp:48
+#: dialogs/taskpropertiesdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1009,14 +1009,14 @@ msgid ""
 "<p><i>Example:</i> phone with mother</p>"
 msgstr ""
 
-#: dialogs/taskpropertiesdialog.cpp:59
+#: dialogs/taskpropertiesdialog.cpp:60
 #, fuzzy, kde-format
 #| msgid "Auto Tracking"
 msgctxt "@title:group"
 msgid "Auto Tracking"
 msgstr "自動追跡"
 
-#: dialogs/taskpropertiesdialog.cpp:86
+#: dialogs/taskpropertiesdialog.cpp:80
 #, kde-format
 msgctxt "order number of desktop: 1, 2, ..."
 msgid "%1."

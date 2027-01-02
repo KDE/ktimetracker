@@ -7,7 +7,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2027-01-02 01:01+0000\n"
 "PO-Revision-Date: 2007-09-03 13:40+0330\n"
 "Last-Translator: Nazanin Kazemi <kazemi@itland.ir>\n"
 "Language-Team: Persian <kde-i18n-fa@kde.org>\n"
@@ -80,7 +80,7 @@ msgctxt "separator between task names"
 msgid ", "
 msgstr "، "
 
-#: base/taskview.cpp:102
+#: base/taskview.cpp:105
 #, kde-format
 msgid ""
 "Error storing new task. Your changes were not saved. Make sure you can edit "
@@ -92,29 +92,29 @@ msgstr ""
 "پرونده، از همه کاربردها خارج شده و هر پرونده قفلی که به نام آن مربوط است را "
 "از   ~/.kde/share/apps/kabc/lock/  حذف کنید."
 
-#: base/taskview.cpp:197
+#: base/taskview.cpp:200
 #, kde-format
 msgid ""
 "Your virtual desktop number is too high, desktop tracking will not work."
 msgstr ""
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgctxt "@info:progress"
 msgid "Stopping timers..."
 msgstr ""
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgid "Cancel"
 msgstr ""
 
-#: base/taskview.cpp:339 base/taskview.cpp:415
+#: base/taskview.cpp:343 base/taskview.cpp:423
 #, kde-format
 msgid "Unnamed Task"
 msgstr "تکلیف بی‌نام"
 
-#: base/taskview.cpp:358
+#: base/taskview.cpp:362
 #, fuzzy, kde-format
 #| msgid ""
 #| "Error storing new task. Your changes were not saved. Make sure you can "
@@ -131,26 +131,26 @@ msgstr ""
 "پرونده، از همه کاربردها خارج شده و هر پرونده قفلی که به نام آن مربوط است را "
 "از   ~/.kde/share/apps/kabc/lock/  حذف کنید."
 
-#: base/taskview.cpp:395
+#: base/taskview.cpp:399
 #, fuzzy, kde-format
 #| msgid "New Sub Task"
 msgctxt "@title:window"
 msgid "New Sub Task"
 msgstr "زیرتکلیف جدید"
 
-#: base/taskview.cpp:413
+#: base/taskview.cpp:417
 #, fuzzy, kde-format
 #| msgid "Edit Task"
 msgctxt "@title:window"
 msgid "Edit Task"
 msgstr "ویرایش تکلیف"
 
-#: base/taskview.cpp:444 base/taskview.cpp:485 base/taskview.cpp:507
+#: base/taskview.cpp:452 base/taskview.cpp:493 base/taskview.cpp:515
 #, kde-format
 msgid "No task selected."
 msgstr "تکلیفی برگزیده نشد."
 
-#: base/taskview.cpp:490
+#: base/taskview.cpp:498
 #, fuzzy, kde-format
 #| msgid ""
 #| "Are you sure you want to delete the task named\n"
@@ -164,7 +164,7 @@ msgstr ""
 "»%1« و تمام تاریخچه آن را حذف کنید؟\n"
 "نکته: همه زیرتکلیفهای آن و تاریخچه‌هایشان هم حذف می‌شود."
 
-#: base/taskview.cpp:494
+#: base/taskview.cpp:502
 #, fuzzy, kde-format
 #| msgid "Deleting Task"
 msgctxt "@title:window"
@@ -671,20 +671,20 @@ msgctxt "@title:window"
 msgid "Edit Task Time"
 msgstr "ویرایش تکلیف"
 
-#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:42
+#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:43
 #, fuzzy, kde-format
 #| msgid "Task"
 msgctxt "@title:group"
 msgid "Task"
 msgstr "تکلیف"
 
-#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:51
+#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:52
 #, fuzzy, kde-format
 #| msgid "Task Name"
 msgid "Task Name:"
 msgstr "نام تکلیف"
 
-#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:56
+#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:57
 #, kde-format
 msgid "Task Description:"
 msgstr ""
@@ -974,7 +974,7 @@ msgstr ""
 msgid "Edit History"
 msgstr "ویرایش تاریخچه"
 
-#: dialogs/taskpropertiesdialog.cpp:48
+#: dialogs/taskpropertiesdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -982,14 +982,14 @@ msgid ""
 "<p><i>Example:</i> phone with mother</p>"
 msgstr ""
 
-#: dialogs/taskpropertiesdialog.cpp:59
+#: dialogs/taskpropertiesdialog.cpp:60
 #, fuzzy, kde-format
 #| msgid "A&uto Tracking"
 msgctxt "@title:group"
 msgid "Auto Tracking"
 msgstr "ردگیری &خودکار‌"
 
-#: dialogs/taskpropertiesdialog.cpp:86
+#: dialogs/taskpropertiesdialog.cpp:80
 #, kde-format
 msgctxt "order number of desktop: 1, 2, ..."
 msgid "%1."

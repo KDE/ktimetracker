@@ -9,7 +9,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2027-01-02 01:01+0000\n"
 "PO-Revision-Date: 2026-08-09 10:36+0200\n"
 "Last-Translator: Libor Filípek <libor.filipek@gmail.com>\n"
 "Language-Team: Czech <kde-i18n-doc@kde.org>\n"
@@ -80,7 +80,7 @@ msgctxt "separator between task names"
 msgid ", "
 msgstr ", "
 
-#: base/taskview.cpp:102
+#: base/taskview.cpp:105
 #, kde-format
 msgid ""
 "Error storing new task. Your changes were not saved. Make sure you can edit "
@@ -91,7 +91,7 @@ msgstr ""
 "upravovat soubor iCalendaru. Zároveň ukončete všechny aplikace používající "
 "tento soubor a odstraňte všechny zámky z ~/.kde/share/apps/kabc/lock/ "
 
-#: base/taskview.cpp:197
+#: base/taskview.cpp:200
 #, kde-format
 msgid ""
 "Your virtual desktop number is too high, desktop tracking will not work."
@@ -99,23 +99,23 @@ msgstr ""
 "Počet vašich virtuálních ploch je příliš vysoký, sledování ploch nebude "
 "fungovat."
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgctxt "@info:progress"
 msgid "Stopping timers..."
 msgstr "Zastavuji časovače..."
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgid "Cancel"
 msgstr "Zrušit"
 
-#: base/taskview.cpp:339 base/taskview.cpp:415
+#: base/taskview.cpp:343 base/taskview.cpp:423
 #, kde-format
 msgid "Unnamed Task"
 msgstr "Nepojmenovaná úloha"
 
-#: base/taskview.cpp:358
+#: base/taskview.cpp:362
 #, kde-format
 msgid ""
 "Error storing new task. Your changes were not saved. Make sure you can edit "
@@ -126,24 +126,24 @@ msgstr ""
 "upravovat soubor iCalendaru. Zároveň ukončete všechny aplikace používající "
 "tento soubor a odstraňte všechny zámky z ~/.kde/share/apps/kabc/lock/"
 
-#: base/taskview.cpp:395
+#: base/taskview.cpp:399
 #, kde-format
 msgctxt "@title:window"
 msgid "New Sub Task"
 msgstr "Nová podúloha"
 
-#: base/taskview.cpp:413
+#: base/taskview.cpp:417
 #, kde-format
 msgctxt "@title:window"
 msgid "Edit Task"
 msgstr "Upravit úlohu"
 
-#: base/taskview.cpp:444 base/taskview.cpp:485 base/taskview.cpp:507
+#: base/taskview.cpp:452 base/taskview.cpp:493 base/taskview.cpp:515
 #, kde-format
 msgid "No task selected."
 msgstr "Žádný úloha není vybrána."
 
-#: base/taskview.cpp:490
+#: base/taskview.cpp:498
 #, kde-format
 msgid ""
 "Are you sure you want to delete the selected task and its entire history?\n"
@@ -152,7 +152,7 @@ msgstr ""
 "Opravdu si přejete smazat vybranou úlohu a celou její historii?\n"
 "Poznámka: všechny podúlohy a jejich historie budou taktéž smazány."
 
-#: base/taskview.cpp:494
+#: base/taskview.cpp:502
 #, kde-format
 msgctxt "@title:window"
 msgid "Deleting Task"
@@ -603,18 +603,18 @@ msgctxt "@title:window"
 msgid "Edit Task Time"
 msgstr "Upravit čas úlohy"
 
-#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:42
+#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:43
 #, kde-format
 msgctxt "@title:group"
 msgid "Task"
 msgstr "Úloha"
 
-#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:51
+#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:52
 #, kde-format
 msgid "Task Name:"
 msgstr "Název úlohy:"
 
-#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:56
+#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:57
 #, kde-format
 msgid "Task Description:"
 msgstr "Popis úlohy:"
@@ -895,7 +895,7 @@ msgstr "Vyberte prosím úlohu, kterou chcete smazat."
 msgid "Edit History"
 msgstr "Upravit historii"
 
-#: dialogs/taskpropertiesdialog.cpp:48
+#: dialogs/taskpropertiesdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -905,13 +905,13 @@ msgstr ""
 "<p>Zde zadejte název úlohy. Můžete si jej zvolit libovolně.</p>\n"
 "<p><i>Příklad:</i> zavolat matce</p>"
 
-#: dialogs/taskpropertiesdialog.cpp:59
+#: dialogs/taskpropertiesdialog.cpp:60
 #, kde-format
 msgctxt "@title:group"
 msgid "Auto Tracking"
 msgstr "Automatické sledování"
 
-#: dialogs/taskpropertiesdialog.cpp:86
+#: dialogs/taskpropertiesdialog.cpp:80
 #, kde-format
 msgctxt "order number of desktop: 1, 2, ..."
 msgid "%1."

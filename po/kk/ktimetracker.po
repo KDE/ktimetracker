@@ -5,7 +5,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: karm\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-11-22 01:06+0000\n"
+"POT-Creation-Date: 2027-01-02 01:01+0000\n"
 "PO-Revision-Date: 2012-08-05 05:43+0600\n"
 "Last-Translator: Sairan Kikkarin\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -81,7 +81,7 @@ msgctxt "separator between task names"
 msgid ", "
 msgstr ", "
 
-#: base/taskview.cpp:102
+#: base/taskview.cpp:105
 #, kde-format
 msgid ""
 "Error storing new task. Your changes were not saved. Make sure you can edit "
@@ -93,7 +93,7 @@ msgstr ""
 "жабыңыз және ол файлға қатысты ~/.kde/share/apps/kabc/lock/ қапшығындағы "
 "бүкіл бұғат файлдарды өшіріп тастаңыз."
 
-#: base/taskview.cpp:197
+#: base/taskview.cpp:200
 #, fuzzy, kde-format
 #| msgid ""
 #| "Your virtual desktop number is too high, desktop tracking will not work"
@@ -101,23 +101,23 @@ msgid ""
 "Your virtual desktop number is too high, desktop tracking will not work."
 msgstr "Виртуалды үстелдер тым көп, үстел қадағалауы істемейді"
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgctxt "@info:progress"
 msgid "Stopping timers..."
 msgstr ""
 
-#: base/taskview.cpp:273
+#: base/taskview.cpp:276
 #, kde-format
 msgid "Cancel"
 msgstr ""
 
-#: base/taskview.cpp:339 base/taskview.cpp:415
+#: base/taskview.cpp:343 base/taskview.cpp:423
 #, kde-format
 msgid "Unnamed Task"
 msgstr "Аталмаған тапсырма"
 
-#: base/taskview.cpp:358
+#: base/taskview.cpp:362
 #, fuzzy, kde-format
 #| msgid ""
 #| "Error storing new task. Your changes were not saved. Make sure you can "
@@ -134,26 +134,26 @@ msgstr ""
 "жабыңыз және ол файлға қатысты ~/.kde/share/apps/kabc/lock/ қапшығындағы "
 "бүкіл бұғат файлдарды өшіріп тастаңыз."
 
-#: base/taskview.cpp:395
+#: base/taskview.cpp:399
 #, fuzzy, kde-format
 #| msgid "New Sub Task"
 msgctxt "@title:window"
 msgid "New Sub Task"
 msgstr "Жаңа ішкі тапсырмасы"
 
-#: base/taskview.cpp:413
+#: base/taskview.cpp:417
 #, fuzzy, kde-format
 #| msgid "Edit Task"
 msgctxt "@title:window"
 msgid "Edit Task"
 msgstr "Тапсырманы өңдеу"
 
-#: base/taskview.cpp:444 base/taskview.cpp:485 base/taskview.cpp:507
+#: base/taskview.cpp:452 base/taskview.cpp:493 base/taskview.cpp:515
 #, kde-format
 msgid "No task selected."
 msgstr "Таңдалған тапсырма жоқ."
 
-#: base/taskview.cpp:490
+#: base/taskview.cpp:498
 #, fuzzy, kde-format
 #| msgid ""
 #| "Are you sure you want to delete the selected task and its entire "
@@ -166,7 +166,7 @@ msgstr ""
 "\"%1\" деп аталған тапсырманы, оның журналымен қоса шын өшірмексіз бе?\n"
 "ЕСКЕРТУ: оның барлық ішкі тапсырмалары де өздерінің журналдарымен өшіріледі."
 
-#: base/taskview.cpp:494
+#: base/taskview.cpp:502
 #, fuzzy, kde-format
 #| msgid "Deleting Task"
 msgctxt "@title:window"
@@ -701,19 +701,19 @@ msgctxt "@title:window"
 msgid "Edit Task Time"
 msgstr "Тапсырманы өңдеу"
 
-#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:42
+#: dialogs/edittimedialog.cpp:36 dialogs/taskpropertiesdialog.cpp:43
 #, fuzzy, kde-format
 #| msgid "Task"
 msgctxt "@title:group"
 msgid "Task"
 msgstr "Тапсырма"
 
-#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:51
+#: dialogs/edittimedialog.cpp:47 dialogs/taskpropertiesdialog.cpp:52
 #, kde-format
 msgid "Task Name:"
 msgstr "Тапсырманың атауы:"
 
-#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:56
+#: dialogs/edittimedialog.cpp:54 dialogs/taskpropertiesdialog.cpp:57
 #, fuzzy, kde-format
 #| msgid "Description:"
 msgid "Task Description:"
@@ -1007,7 +1007,7 @@ msgstr "Өшіретін тапсырманы таңдаңыз."
 msgid "Edit History"
 msgstr "Журналын өңдеу"
 
-#: dialogs/taskpropertiesdialog.cpp:48
+#: dialogs/taskpropertiesdialog.cpp:49
 #, kde-format
 msgctxt "@info:whatsthis"
 msgid ""
@@ -1015,14 +1015,14 @@ msgid ""
 "<p><i>Example:</i> phone with mother</p>"
 msgstr ""
 
-#: dialogs/taskpropertiesdialog.cpp:59
+#: dialogs/taskpropertiesdialog.cpp:60
 #, fuzzy, kde-format
 #| msgid "Auto Tracking"
 msgctxt "@title:group"
 msgid "Auto Tracking"
 msgstr "Авто қадағалау"
 
-#: dialogs/taskpropertiesdialog.cpp:86
+#: dialogs/taskpropertiesdialog.cpp:80
 #, kde-format
 msgctxt "order number of desktop: 1, 2, ..."
 msgid "%1."
